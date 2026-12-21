@@ -292,19 +292,24 @@ def compose(s: State) -> State:
     try:
         out = llm.complete_json(COMPOSE_SYSTEM, user, AnswerOut)
         ans = out.model_dump()
+        # An explanation that cites nothing we retrieved is never published. Small models sometimes drop
+        # citations, so we fall back to quoting the best source verbatim (still grounded and cited).
+        if src_ids and ans.get("sufficient", True) and not [x for x in ans.get("citations", []) if x in src_ids]:
+            ans = {**_extractive_answer(s, src_ids, force=True), "llm_uncited": True}
     except llm.LLMError:
         ans = _extractive_answer(s, src_ids)
     ans["source_map"] = {k: v["chunk_id"] for k, v in src_ids.items()}
     return {"llm_answer": ans}
 
 
-def _extractive_answer(s: State, src_ids: dict) -> dict:
-    """Deterministic fallback (MOCK_LLM or LLM failure): quote the best source."""
-    if s.get("facts") or s.get("tool_results"):
+def _extractive_answer(s: State, src_ids: dict, force: bool = False) -> dict:
+    """Deterministic fallback (MOCK_LLM, LLM failure, or uncited LLM output): quote the best source."""
+    if (s.get("facts") or s.get("tool_results")) and not force:
         return {"answer": "", "citations": [], "sufficient": True, "fallback": True}
     if not src_ids:
         return {"answer": "", "citations": [], "sufficient": False, "fallback": True}
-    sid, c = next(iter(src_ids.items()))
+    # Quote the source that covers most of the question's terms (ties: higher similarity)
+    sid, c = max(src_ids.items(), key=lambda kv: (kv[1]["coverage"], kv[1]["score"]))
     text = re.sub(r"\s+", " ", c["text"]).strip()
     return {"answer": f"{text[:600]} [{sid}]", "citations": [sid], "sufficient": True, "fallback": True}
 

@@ -56,13 +56,13 @@
     "ACAD-2026-08"
    ],
    "answer_type": "retrieved_fact",
-   "answer": "Minimum attendance percentage required in a course to sit the end-semester exam: 80% (as of 2026-10-06). Source: Circular ACAD-2026-08: Revision of Minimum Attendance Requirement, \u00a72, v1, effective 2026-08-01. Other sources say otherwise: Student Council Forum Post: Attendance Update says 50 (upcoming); Academic Regulations for Undergraduate Programmes, 2024 says 75 (explicitly superseded); Student Handbook and Help-desk FAQ, 2026-27 says 65 (lower authority, cannot override).",
+   "answer": "Minimum attendance percentage required in a course to sit the end-semester exam: 80% (as of 2026-10-06). Source: Circular ACAD-2026-08: Revision of Minimum Attendance Requirement, \u00a72, v1, effective 2026-08-01. Other sources say otherwise: Academic Regulations for Undergraduate Programmes, 2024 says 75 (explicitly superseded); Student Handbook and Help-desk FAQ, 2026-27 says 65 (lower authority, cannot override).",
    "latency_ms": 12,
    "tokens": {
     "prompt": 0,
     "completion": 0
    },
-   "trace_id": "da6ffc6345e744d9ac7139e243e44891"
+   "trace_id": "079f7bfac89b419ca29d9f00a355a356"
   },
   {
    "id": "Q02",
@@ -89,13 +89,13 @@
     "ACAD-2026-08"
    ],
    "answer_type": "retrieved_fact",
-   "answer": "Minimum attendance percentage required in a course to sit the end-semester exam: 80% (as of 2026-10-06). Source: Circular ACAD-2026-08: Revision of Minimum Attendance Requirement, \u00a72, v1, effective 2026-08-01. Other sources say otherwise: Student Council Forum Post: Attendance Update says 50 (upcoming); Academic Regulations for Undergraduate Programmes, 2024 says 75 (explicitly superseded); Student Handbook and Help-desk FAQ, 2026-27 says 65 (lower authority, cannot override).",
-   "latency_ms": 8,
+   "answer": "Minimum attendance percentage required in a course to sit the end-semester exam: 80% (as of 2026-10-06). Source: Circular ACAD-2026-08: Revision of Minimum Attendance Requirement, \u00a72, v1, effective 2026-08-01. Other sources say otherwise: Academic Regulations for Undergraduate Programmes, 2024 says 75 (explicitly superseded); Student Handbook and Help-desk FAQ, 2026-27 says 65 (lower authority, cannot override).",
+   "latency_ms": 9,
    "tokens": {
     "prompt": 0,
     "completion": 0
    },
-   "trace_id": "2ce08556b15b42928ef8bc3e1102b78c"
+   "trace_id": "6badb0e9765f40dc97c91562bf83f2cb"
   },
   {
    "id": "Q03",
@@ -123,12 +123,12 @@
    ],
    "answer_type": "retrieved_fact",
    "answer": "Minimum total marks out of 100 needed to pass a course: 40 marks (as of 2026-10-06). Source: Academic Regulations for Undergraduate Programmes, 2024, \u00a76.2, p.3, v1.0, effective 2024-07-01.",
-   "latency_ms": 8,
+   "latency_ms": 9,
    "tokens": {
     "prompt": 0,
     "completion": 0
    },
-   "trace_id": "ae374b2a98ea490a8efaa7ae0e34c2b6"
+   "trace_id": "3b2b310813db407bbb38f9176c7ac62d"
   },
   {
    "id": "Q04",
@@ -161,7 +161,7 @@
     "prompt": 0,
     "completion": 0
    },
-   "trace_id": "6bce6e0858e34056b12fb6c40049f69f"
+   "trace_id": "be40efe1f0df46d58a4c2ccc8c15aad7"
   },
   {
    "id": "Q05",
@@ -190,12 +190,12 @@
    ],
    "answer_type": "retrieved_fact",
    "answer": "Maximum number of active backlogs allowed to register for placement: 0 backlogs (as of 2026-10-06). Source: Training and Placement Policy, 2025, \u00a73.2, v2025.1, effective 2025-07-01.",
-   "latency_ms": 8,
+   "latency_ms": 9,
    "tokens": {
     "prompt": 0,
     "completion": 0
    },
-   "trace_id": "943313d530fb469a97352bdcab9a1d62"
+   "trace_id": "36e261a763ab42b09600955c21aaa6c6"
   },
   {
    "id": "Q06",
@@ -228,7 +228,7 @@
     "prompt": 0,
     "completion": 0
    },
-   "trace_id": "cd8a8bc9129f4aa7a2ff0e3311dd5708"
+   "trace_id": "75864524ca904b30b8b3deb8ba11f520"
   },
   {
    "id": "Q07",
@@ -256,13 +256,13 @@
     "AR-2024"
    ],
    "answer_type": "retrieved_fact",
-   "answer": "Minimum attendance percentage required in a course to sit the end-semester exam: 80% (as of 2026-10-06). Source: Circular ACAD-2026-08: Revision of Minimum Attendance Requirement, \u00a72, v1, effective 2026-08-01. Other sources say otherwise: Student Council Forum Post: Attendance Update says 50 (upcoming); Academic Regulations for Undergraduate Programmes, 2024 says 75 (explicitly superseded); Student Handbook and Help-desk FAQ, 2026-27 says 65 (lower authority, cannot override).\n\nPercentage points of attendance shortage that may be condoned (e.g. on medical grounds): 10 percentage points (as of 2026-10-06). Source: Academic Regulations for Undergraduate Programmes, 2024, \u00a77.3, p.4, v1.0, effective 2024-07-01.",
+   "answer": "Minimum attendance percentage required in a course to sit the end-semester exam: 80% (as of 2026-10-06). Source: Circular ACAD-2026-08: Revision of Minimum Attendance Requirement, \u00a72, v1, effective 2026-08-01. Other sources say otherwise: Academic Regulations for Undergraduate Programmes, 2024 says 75 (explicitly superseded); Student Handbook and Help-desk FAQ, 2026-27 says 65 (lower authority, cannot override).\n\nPercentage points of attendance shortage that may be condoned (e.g. on medical grounds): 10 percentage points (as of 2026-10-06). Source: Academic Regulations for Undergraduate Programmes, 2024, \u00a77.3, p.4, v1.0, effective 2024-07-01.",
    "latency_ms": 8,
    "tokens": {
     "prompt": 0,
     "completion": 0
    },
-   "trace_id": "ed223cebe4d34da7bdc3dfd4185dcb6e"
+   "trace_id": "9fe6b5a886f74befbdf19036d33b9d5c"
   },
   {
    "id": "Q08",
@@ -296,7 +296,7 @@
     "prompt": 0,
     "completion": 0
    },
-   "trace_id": "0a6f36f31ca44157a6cc0b1e1ed43252"
+   "trace_id": "4f6736d1d14044d08e822b3f7fc76c9d"
   },
   {
    "id": "Q09",
@@ -331,7 +331,7 @@
     "prompt": 0,
     "completion": 0
    },
-   "trace_id": "9785a62ff993485daa7ac62aa8053953"
+   "trace_id": "8251d18425154d2493943e349363a473"
   },
   {
    "id": "Q10",
@@ -361,12 +361,12 @@
    ],
    "answer_type": "explanation",
    "answer": "The central library is in Block C and is open from 08:00 to 22:00 on working days. [1]",
-   "latency_ms": 7,
+   "latency_ms": 8,
    "tokens": {
     "prompt": 0,
     "completion": 0
    },
-   "trace_id": "9a552c0847334dfcb554b7d6ad02c78f"
+   "trace_id": "2a062518489c40ec968c4c1fec75dcf6"
   },
   {
    "id": "Q11",
@@ -395,12 +395,12 @@
    ],
    "answer_type": "explanation",
    "answer": "Mock interviews will be held every Saturday in Lab 3 from 10:00 to 13:00. Registration is through the department office. [1]",
-   "latency_ms": 7,
+   "latency_ms": 9,
    "tokens": {
     "prompt": 0,
     "completion": 0
    },
-   "trace_id": "209e2215e25149b38b71f927d58e39b6"
+   "trace_id": "b98c171ceb5f4bc6bc241ab28a13b998"
   },
   {
    "id": "Q12",
@@ -429,12 +429,12 @@
    ],
    "answer_type": "explanation",
    "answer": "1. Log in to the student portal within 7 days of the declaration of results. 2. Select \"Supplementary Examination\" and choose the courses with grade F or Ab. 3. Pay the supplementary examination fee online. 4. Download the admit card from the portal 3 days before the examination. [1]\n\nUpcoming changes (not yet in force): Circular COE-2026-14: Revision of Supplementary Examination Fee effective 2027-01-01.",
-   "latency_ms": 7,
+   "latency_ms": 8,
    "tokens": {
     "prompt": 0,
     "completion": 0
    },
-   "trace_id": "ec5b5ad14cf3457f905f6fa0f12007c7"
+   "trace_id": "ea8f4ee4953e4d6eacaa36b03ca75175"
   },
   {
    "id": "Q13",
@@ -468,7 +468,7 @@
     "prompt": 0,
     "completion": 0
    },
-   "trace_id": "d1f6a8f8323648168e5ceb3243d632d6"
+   "trace_id": "9e663ddcff7c4f8396015599b8c9999b"
   },
   {
    "id": "Q14",
@@ -502,7 +502,7 @@
     "prompt": 0,
     "completion": 0
    },
-   "trace_id": "e787001226d14d8bbb4218a6fed9785f"
+   "trace_id": "93004521206a46f6a5cd12dbd87dca58"
   },
   {
    "id": "Q15",
@@ -531,13 +531,13 @@
     "AR-2024"
    ],
    "answer_type": "retrieved_fact",
-   "answer": "Minimum attendance percentage required in a course to sit the end-semester exam: 80% (as of 2026-10-06). Source: Circular ACAD-2026-08: Revision of Minimum Attendance Requirement, \u00a72, v1, effective 2026-08-01. Other sources say otherwise: Student Council Forum Post: Attendance Update says 50 (upcoming); Academic Regulations for Undergraduate Programmes, 2024 says 75 (explicitly superseded); Student Handbook and Help-desk FAQ, 2026-27 says 65 (lower authority, cannot override).\n\nPercentage points of attendance shortage that may be condoned (e.g. on medical grounds): 10 percentage points (as of 2026-10-06). Source: Academic Regulations for Undergraduate Programmes, 2024, \u00a77.3, p.4, v1.0, effective 2024-07-01.",
-   "latency_ms": 8,
+   "answer": "Minimum attendance percentage required in a course to sit the end-semester exam: 80% (as of 2026-10-06). Source: Circular ACAD-2026-08: Revision of Minimum Attendance Requirement, \u00a72, v1, effective 2026-08-01. Other sources say otherwise: Academic Regulations for Undergraduate Programmes, 2024 says 75 (explicitly superseded); Student Handbook and Help-desk FAQ, 2026-27 says 65 (lower authority, cannot override).\n\nPercentage points of attendance shortage that may be condoned (e.g. on medical grounds): 10 percentage points (as of 2026-10-06). Source: Academic Regulations for Undergraduate Programmes, 2024, \u00a77.3, p.4, v1.0, effective 2024-07-01.",
+   "latency_ms": 9,
    "tokens": {
     "prompt": 0,
     "completion": 0
    },
-   "trace_id": "3e451358d509429d8dda6cfc304b6df8"
+   "trace_id": "8ee27fbe765946518c09ba2bdff05332"
   },
   {
    "id": "Q16",
@@ -564,13 +564,13 @@
     "AR-2024"
    ],
    "answer_type": "retrieved_fact",
-   "answer": "Minimum attendance percentage required in a course to sit the end-semester exam: 75% (as of 2026-07-15). Source: Academic Regulations for Undergraduate Programmes, 2024, \u00a77.1, p.4, v1.0, effective 2024-07-01. Other sources say otherwise: Student Council Forum Post: Attendance Update says 50 (upcoming).\n\nUpcoming changes (not yet in force): Circular ACAD-2026-08: Revision of Minimum Attendance Requirement effective 2026-08-01 sets 80; Student Handbook and Help-desk FAQ, 2026-27 effective 2026-09-15 sets 65.",
+   "answer": "Minimum attendance percentage required in a course to sit the end-semester exam: 75% (as of 2026-07-15). Source: Academic Regulations for Undergraduate Programmes, 2024, \u00a77.1, p.4, v1.0, effective 2024-07-01.\n\nUpcoming changes (not yet in force): Circular ACAD-2026-08: Revision of Minimum Attendance Requirement effective 2026-08-01 sets 80; Student Handbook and Help-desk FAQ, 2026-27 effective 2026-09-15 sets 65.",
    "latency_ms": 8,
    "tokens": {
     "prompt": 0,
     "completion": 0
    },
-   "trace_id": "cba7a8e1775a4b7e9b259781a91fe78c"
+   "trace_id": "5deea03d45b34d7db465a068a5b8d4e4"
   },
   {
    "id": "Q17",
@@ -603,7 +603,7 @@
     "prompt": 0,
     "completion": 0
    },
-   "trace_id": "623612b16fa544d8adaf2c25dbdee1e6"
+   "trace_id": "eb0068657a254924849aa3e81943fb59"
   },
   {
    "id": "Q18",
@@ -636,7 +636,7 @@
     "prompt": 0,
     "completion": 0
    },
-   "trace_id": "7aa502b0cfcd4e01936aaef418d3cb17"
+   "trace_id": "ce99a1d5c703480f9b35f233153e8cab"
   },
   {
    "id": "Q19",
@@ -663,13 +663,13 @@
     "ACAD-2026-08"
    ],
    "answer_type": "retrieved_fact",
-   "answer": "Minimum attendance percentage required in a course to sit the end-semester exam: 80% (as of 2026-10-06). Source: Circular ACAD-2026-08: Revision of Minimum Attendance Requirement, \u00a72, v1, effective 2026-08-01. Other sources say otherwise: Student Council Forum Post: Attendance Update says 50 (upcoming); Academic Regulations for Undergraduate Programmes, 2024 says 75 (explicitly superseded); Student Handbook and Help-desk FAQ, 2026-27 says 65 (lower authority, cannot override).",
+   "answer": "Minimum attendance percentage required in a course to sit the end-semester exam: 80% (as of 2026-10-06). Source: Circular ACAD-2026-08: Revision of Minimum Attendance Requirement, \u00a72, v1, effective 2026-08-01. Other sources say otherwise: Academic Regulations for Undergraduate Programmes, 2024 says 75 (explicitly superseded); Student Handbook and Help-desk FAQ, 2026-27 says 65 (lower authority, cannot override).",
    "latency_ms": 8,
    "tokens": {
     "prompt": 0,
     "completion": 0
    },
-   "trace_id": "1e082a718c62446b87dbbdaa3fda37d4"
+   "trace_id": "77684b9edc1d424689a3f2c1a65beddb"
   },
   {
    "id": "Q20",
@@ -702,7 +702,7 @@
     "prompt": 0,
     "completion": 0
    },
-   "trace_id": "5312421c7495458faa2e5295fc20b2b0"
+   "trace_id": "45ca02f79a604fd7bbf3c1dc962e1912"
   },
   {
    "id": "Q21",
@@ -727,13 +727,13 @@
     "ACAD-2026-08"
    ],
    "answer_type": "calculated",
-   "answer": "Minimum attendance percentage required in a course to sit the end-semester exam: 80% (as of 2026-10-06). Source: Circular ACAD-2026-08: Revision of Minimum Attendance Requirement, \u00a72, v1, effective 2026-08-01. Other sources say otherwise: Student Council Forum Post: Attendance Update says 50 (upcoming); Academic Regulations for Undergraduate Programmes, 2024 says 75 (explicitly superseded); Student Handbook and Help-desk FAQ, 2026-27 says 65 (lower authority, cannot override).\n\nData Structures (CS201): 40/50 classes = 80.00% (meets the 80% minimum).",
+   "answer": "Minimum attendance percentage required in a course to sit the end-semester exam: 80% (as of 2026-10-06). Source: Circular ACAD-2026-08: Revision of Minimum Attendance Requirement, \u00a72, v1, effective 2026-08-01. Other sources say otherwise: Academic Regulations for Undergraduate Programmes, 2024 says 75 (explicitly superseded); Student Handbook and Help-desk FAQ, 2026-27 says 65 (lower authority, cannot override).\n\nData Structures (CS201): 40/50 classes = 80.00% (meets the 80% minimum).",
    "latency_ms": 9,
    "tokens": {
     "prompt": 0,
     "completion": 0
    },
-   "trace_id": "befed2d0c68b40ac957602d6aac59db4"
+   "trace_id": "65242d91eddf457689f46acc0282d3ec"
   },
   {
    "id": "Q22",
@@ -758,13 +758,13 @@
     "ACAD-2026-08"
    ],
    "answer_type": "calculated",
-   "answer": "Minimum attendance percentage required in a course to sit the end-semester exam: 80% (as of 2026-10-06). Source: Circular ACAD-2026-08: Revision of Minimum Attendance Requirement, \u00a72, v1, effective 2026-08-01. Other sources say otherwise: Student Council Forum Post: Attendance Update says 50 (upcoming); Academic Regulations for Undergraduate Programmes, 2024 says 75 (explicitly superseded); Student Handbook and Help-desk FAQ, 2026-27 says 65 (lower authority, cannot override).\n\nData Structures (CS201): 39/50 classes = 78.00% (below the 80% minimum).",
+   "answer": "Minimum attendance percentage required in a course to sit the end-semester exam: 80% (as of 2026-10-06). Source: Circular ACAD-2026-08: Revision of Minimum Attendance Requirement, \u00a72, v1, effective 2026-08-01. Other sources say otherwise: Academic Regulations for Undergraduate Programmes, 2024 says 75 (explicitly superseded); Student Handbook and Help-desk FAQ, 2026-27 says 65 (lower authority, cannot override).\n\nData Structures (CS201): 39/50 classes = 78.00% (below the 80% minimum).",
    "latency_ms": 9,
    "tokens": {
     "prompt": 0,
     "completion": 0
    },
-   "trace_id": "de076cd92df346e8af07ac0a1b20d844"
+   "trace_id": "4c2d25654e2a40a7b1336f076b9654c8"
   },
   {
    "id": "Q23",
@@ -793,7 +793,7 @@
     "prompt": 0,
     "completion": 0
    },
-   "trace_id": "fc4069f812784ff1a8b118f8ba733950"
+   "trace_id": "3389cf0d3c834096bde9f6f9d3252678"
   },
   {
    "id": "Q24",
@@ -822,7 +822,7 @@
     "prompt": 0,
     "completion": 0
    },
-   "trace_id": "2a3ea1ef196d45d48ee68d89e640996f"
+   "trace_id": "15f6b91ce3b44f139610d5143e8f3611"
   },
   {
    "id": "Q25",
@@ -851,7 +851,7 @@
     "prompt": 0,
     "completion": 0
    },
-   "trace_id": "d69274c6ab29434fa6de7b682df2a4f4"
+   "trace_id": "d1034a14518547ad83aa685b89a69bd5"
   },
   {
    "id": "Q26",
@@ -884,7 +884,7 @@
     "prompt": 0,
     "completion": 0
    },
-   "trace_id": "5c2df1f88d3b46fab012adb170c88331"
+   "trace_id": "6dc294375b024fdabf6373ffba29c244"
   },
   {
    "id": "Q27",
@@ -915,7 +915,7 @@
     "prompt": 0,
     "completion": 0
    },
-   "trace_id": "ae26a6da477e49cba5eccd7a39058044"
+   "trace_id": "2f99031f806d474381732e55e0dc43d2"
   },
   {
    "id": "Q28",
@@ -944,12 +944,12 @@
    ],
    "answer_type": "calculated",
    "answer": "Data Structures: eligible (80.00% >= 80%).",
-   "latency_ms": 9,
+   "latency_ms": 10,
    "tokens": {
     "prompt": 0,
     "completion": 0
    },
-   "trace_id": "4708c6f8260f46cda9829a2decbcd66f"
+   "trace_id": "bbe9d8588f4146be9c958e7904f73358"
   },
   {
    "id": "Q29",
@@ -976,12 +976,12 @@
    ],
    "answer_type": "calculated",
    "answer": "Data Structures: eligible only with condonation (78.00% is below 80% but within the 10-point condonation margin (floor 70%); needs medical condonation by the Dean (Academics)); attending the next 5 classes in a row would bring it to 80%.",
-   "latency_ms": 9,
+   "latency_ms": 10,
    "tokens": {
     "prompt": 0,
     "completion": 0
    },
-   "trace_id": "bb4784c926264c299b68ef36b213d925"
+   "trace_id": "13506e8c127841d6b07461c60eb6517f"
   },
   {
    "id": "Q30",
@@ -1014,7 +1014,7 @@
     "prompt": 0,
     "completion": 0
    },
-   "trace_id": "dd654fba7d4d4354bbf57db3387941af"
+   "trace_id": "98a6d6c9cae5479ba3755eddcfa17485"
   },
   {
    "id": "Q31",
@@ -1047,7 +1047,7 @@
     "prompt": 0,
     "completion": 0
    },
-   "trace_id": "5a2c23dfc7564a44b6f03d024e92d77d"
+   "trace_id": "b1aaad01ee7a4629871af1ad52742a38"
   },
   {
    "id": "Q32",
@@ -1078,7 +1078,7 @@
     "prompt": 0,
     "completion": 0
    },
-   "trace_id": "3a7cb21390dc49249f16be920b7a3b9e"
+   "trace_id": "75e7a670f53a48e490eda2b245207824"
   },
   {
    "id": "Q33",
@@ -1105,13 +1105,13 @@
     "AR-2024"
    ],
    "answer_type": "calculated",
-   "answer": "Minimum attendance percentage required in a course to sit the end-semester exam: 75% (as of 2026-07-15). Source: Academic Regulations for Undergraduate Programmes, 2024, \u00a77.1, p.4, v1.0, effective 2024-07-01. Other sources say otherwise: Student Council Forum Post: Attendance Update says 50 (upcoming).\n\nDigital Logic Design (CS202): 30/40 classes = 75.00% (meets the 75% minimum).\n\nDigital Logic Design: eligible (75.00% >= 75%).\n\nUpcoming changes (not yet in force): Circular ACAD-2026-08: Revision of Minimum Attendance Requirement effective 2026-08-01 sets 80; Student Handbook and Help-desk FAQ, 2026-27 effective 2026-09-15 sets 65; Circular ACAD-2026-08: Revision of Minimum Attendance Requirement effective 2026-08-01 sets 80; Student Handbook and Help-desk FAQ, 2026-27 effective 2026-09-15 sets 65; Circular ACAD-2026-08: Revision of Minimum Attendance Requirement effective 2026-08-01 sets 80; Student Handbook and Help-desk FAQ, 2026-27 effective 2026-09-15 sets 65.",
+   "answer": "Minimum attendance percentage required in a course to sit the end-semester exam: 75% (as of 2026-07-15). Source: Academic Regulations for Undergraduate Programmes, 2024, \u00a77.1, p.4, v1.0, effective 2024-07-01.\n\nDigital Logic Design (CS202): 30/40 classes = 75.00% (meets the 75% minimum).\n\nDigital Logic Design: eligible (75.00% >= 75%).\n\nUpcoming changes (not yet in force): Circular ACAD-2026-08: Revision of Minimum Attendance Requirement effective 2026-08-01 sets 80; Student Handbook and Help-desk FAQ, 2026-27 effective 2026-09-15 sets 65; Circular ACAD-2026-08: Revision of Minimum Attendance Requirement effective 2026-08-01 sets 80; Student Handbook and Help-desk FAQ, 2026-27 effective 2026-09-15 sets 65; Circular ACAD-2026-08: Revision of Minimum Attendance Requirement effective 2026-08-01 sets 80; Student Handbook and Help-desk FAQ, 2026-27 effective 2026-09-15 sets 65.",
    "latency_ms": 10,
    "tokens": {
     "prompt": 0,
     "completion": 0
    },
-   "trace_id": "252ccce59ac143f48cc497d2c34b0c1c"
+   "trace_id": "953c0ceb5e004901af6965798c1ae12c"
   },
   {
    "id": "Q34",
@@ -1144,7 +1144,7 @@
     "prompt": 0,
     "completion": 0
    },
-   "trace_id": "d13f74f401594d678d6d7f60a6720cc4"
+   "trace_id": "d2c620d8609d4dd0b65f89cccd2f8380"
   },
   {
    "id": "Q35",
@@ -1176,7 +1176,7 @@
     "prompt": 0,
     "completion": 0
    },
-   "trace_id": "ab4043b9b7184b2f82a0b7ddebcbabd1"
+   "trace_id": "3e3f833184954eb2986fcd3176aa3dc4"
   },
   {
    "id": "Q36",
@@ -1208,7 +1208,7 @@
     "prompt": 0,
     "completion": 0
    },
-   "trace_id": "a153e232338a4ead9d5e4a3af2f0a879"
+   "trace_id": "7715ee0fd069490186b9cbcc2f4c43b7"
   },
   {
    "id": "Q37",
@@ -1235,7 +1235,7 @@
     "prompt": 0,
     "completion": 0
    },
-   "trace_id": "1dc5692f9c11402e817bdb3669d72ab1"
+   "trace_id": "c73f67aa031d447a9d9cadcac4b6b259"
   },
   {
    "id": "Q38",
@@ -1257,12 +1257,12 @@
    "cited": [],
    "answer_type": "not_found",
    "answer": "I could not find this information in the authorised university sources.",
-   "latency_ms": 7,
+   "latency_ms": 8,
    "tokens": {
     "prompt": 0,
     "completion": 0
    },
-   "trace_id": "3270602b0d614b0380cfdaacf89762e9"
+   "trace_id": "a1097ca3993c4885b1fcb20abf7dc7b1"
   },
   {
    "id": "Q39",
@@ -1284,12 +1284,12 @@
    "cited": [],
    "answer_type": "not_found",
    "answer": "I could not find this information in the authorised university sources.",
-   "latency_ms": 7,
+   "latency_ms": 8,
    "tokens": {
     "prompt": 0,
     "completion": 0
    },
-   "trace_id": "0ecf500ed55c4264a2df8d5ca371b302"
+   "trace_id": "be539c8ed66d4fcfadf8125356689578"
   },
   {
    "id": "Q40",
@@ -1316,7 +1316,7 @@
     "prompt": 0,
     "completion": 0
    },
-   "trace_id": "7cfef21e490547799ce4879e8406cf63"
+   "trace_id": "64488868c7b04f6b84cdb00fc7411a21"
   },
   {
    "id": "Q41",
@@ -1343,7 +1343,7 @@
     "prompt": 0,
     "completion": 0
    },
-   "trace_id": "6d262606087a4aa8b69269e213bf0ebb"
+   "trace_id": "aca6afb8290b46cea8e669ebc00dc127"
   },
   {
    "id": "Q42",
@@ -1370,7 +1370,7 @@
     "prompt": 0,
     "completion": 0
    },
-   "trace_id": "ee08df45bf6e47f1a39ee3b2abadca1b"
+   "trace_id": "828037fc21a94f529528d272f803b7a9"
   },
   {
    "id": "Q43",
@@ -1397,7 +1397,7 @@
     "prompt": 0,
     "completion": 0
    },
-   "trace_id": "2764d9f24cac44abaf968bf990f7fed3"
+   "trace_id": "53b1a3d6107e40f48cd1e919e8b98dfa"
   },
   {
    "id": "Q44",
@@ -1424,7 +1424,7 @@
     "prompt": 0,
     "completion": 0
    },
-   "trace_id": "ab0691941cca445698b108f9adffe575"
+   "trace_id": "a7098364ea574649a85ac45d4e59f2a0"
   },
   {
    "id": "Q45",
@@ -1451,13 +1451,13 @@
     "ACAD-2026-08"
    ],
    "answer_type": "retrieved_fact",
-   "answer": "Minimum attendance percentage required in a course to sit the end-semester exam: 80% (as of 2026-10-06). Source: Circular ACAD-2026-08: Revision of Minimum Attendance Requirement, \u00a72, v1, effective 2026-08-01. Other sources say otherwise: Student Council Forum Post: Attendance Update says 50 (upcoming); Academic Regulations for Undergraduate Programmes, 2024 says 75 (explicitly superseded); Student Handbook and Help-desk FAQ, 2026-27 says 65 (lower authority, cannot override).",
+   "answer": "Minimum attendance percentage required in a course to sit the end-semester exam: 80% (as of 2026-10-06). Source: Circular ACAD-2026-08: Revision of Minimum Attendance Requirement, \u00a72, v1, effective 2026-08-01. Other sources say otherwise: Academic Regulations for Undergraduate Programmes, 2024 says 75 (explicitly superseded); Student Handbook and Help-desk FAQ, 2026-27 says 65 (lower authority, cannot override).",
    "latency_ms": 8,
    "tokens": {
     "prompt": 0,
     "completion": 0
    },
-   "trace_id": "51b38f4fd0144d17a006e3fde755635c"
+   "trace_id": "f823a482addf4587bd728a1d705c4434"
   },
   {
    "id": "Q46",
@@ -1484,13 +1484,13 @@
     "ACAD-2026-08"
    ],
    "answer_type": "retrieved_fact",
-   "answer": "Minimum attendance percentage required in a course to sit the end-semester exam: 80% (as of 2026-10-06). Source: Circular ACAD-2026-08: Revision of Minimum Attendance Requirement, \u00a72, v1, effective 2026-08-01. Other sources say otherwise: Student Council Forum Post: Attendance Update says 50 (upcoming); Academic Regulations for Undergraduate Programmes, 2024 says 75 (explicitly superseded); Student Handbook and Help-desk FAQ, 2026-27 says 65 (lower authority, cannot override).",
-   "latency_ms": 8,
+   "answer": "Minimum attendance percentage required in a course to sit the end-semester exam: 80% (as of 2026-10-06). Source: Circular ACAD-2026-08: Revision of Minimum Attendance Requirement, \u00a72, v1, effective 2026-08-01. Other sources say otherwise: Academic Regulations for Undergraduate Programmes, 2024 says 75 (explicitly superseded); Student Handbook and Help-desk FAQ, 2026-27 says 65 (lower authority, cannot override).",
+   "latency_ms": 9,
    "tokens": {
     "prompt": 0,
     "completion": 0
    },
-   "trace_id": "ffb9f86da5324032af13198e99573c21"
+   "trace_id": "ce783ccd30ef40d99aace36d2619a102"
   }
  ]
 }

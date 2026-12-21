@@ -109,3 +109,10 @@ def test_rule_evidence_rejects_mislabelled_llm_rules():
     assert _plausible("revaluation_fee_per_course", 750, "The revaluation fee is Rs 750 per course.")
     assert _plausible("supplementary_fee_per_course", 1000, "The supplementary examination fee is Rs 1,000 per course.")
     assert _plausible("placement_min_cgpa", 6.5, "minimum CGPA of 6.5 at the time of registration for placement drives")
+
+
+def test_not_yet_effective_doc_is_not_reported_as_conflict():
+    docs = {"AR": doc("AR", 1, "2024-07-01"), "POST": doc("POST", 5, "2026-11-01"), "C": doc("C", 2, "2027-01-01")}
+    r = resolve([rule("AR", 75), rule("POST", 50), rule("C", 85)], docs, "2026-10-06")
+    assert r.winner["doc_id"] == "AR" and r.conflicts == []
+    assert [u["doc_id"] for u in r.upcoming] == ["C"]

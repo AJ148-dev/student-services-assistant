@@ -79,9 +79,18 @@ ChromaDB live in the `appdata` volume, so restarts do **not** re-ingest.
 | `CLOUD_FALLBACK` | `false` | **Disclosure:** if `true`, an OpenAI-compatible cloud LLM (`CLOUD_BASE_URL`, `CLOUD_API_KEY`, `CLOUD_MODEL`) is used only when Ollama fails. Off by default and not used for any reported result. |
 | `TOP_K`, `MIN_RELEVANCE` | `8`, `0.35` | retrieval depth and similarity floor |
 
-**Embedding choice:** `bge-small-en-v1.5` (384-d, ~33M params). On our eval set it beat `all-MiniLM-L6-v2` on
-retrieval of short clause-level passages (see `eval/RESULTS.md`). It is CPU-fast, and it supports a query
-instruction prefix, which we use.
+### Model choice
+* **LLM: `qwen2.5:0.5b`** (494M params, ~400 MB). The LLM only routes questions and phrases explanations. Every
+  number, threshold, eligibility decision and precedence choice is code. On our eval set the 0.5B model reaches
+  the same accuracy as larger models at ~1 s per answer on a laptop, with no thermal load. Its weaknesses are
+  handled by validation, not by a bigger model:
+  * it mislabelled rules at ingest ("40 marks to pass" → attendance 40%, "10 days" → fee Rs 10). The **typed
+    evidence check** (`rules.EVIDENCE`) rejects these.
+  * it sometimes drops citations, so an uncited explanation is never published and we quote the best source verbatim instead.
+  Bigger models are one env var away (`OLLAMA_MODEL=qwen2.5:7b`). The student data was generated with `qwen2.5:7b`.
+* **Embeddings: `bge-small-en-v1.5`** (384-d, ~33M params, CPU-fast, supports a query instruction prefix).
+  `all-MiniLM-L6-v2` scored the same on our eval set (both 100%), which is too small to separate them. We kept bge for
+  its stronger published retrieval benchmarks and swap via `EMBED_MODEL`.
 
 ## API contract
 
@@ -139,6 +148,19 @@ must or must not appear, and documents that must or must not be cited. `eval/run
 configuration end-to-end in-process on a fresh database, and `eval/report.py` writes the comparison to
 **`eval/RESULTS.md`**.
 Configurations compared: full system, `naive` precedence baseline, no-LLM (`MOCK_LLM`), MiniLM embeddings.
+
+| configuration | pass rate | conflicts | policy | procedure | safety | p50 latency |
+|---|---|---|---|---|---|---|
+| **qwen2.5:0.5b + bge + Annex A policy (submitted)** | **100%** | 3/3 | 11/11 | 4/4 | 6/6 | 1.0 s |
+| same, MiniLM embeddings | 100% | 3/3 | 11/11 | 4/4 | 6/6 | 1.1 s |
+| no LLM (`MOCK_LLM=true`) | 95.7% | 3/3 | 11/11 | 2/4 | 6/6 | 8 ms |
+| naive precedence (latest date wins) | 76.1% | 0/3 | 7/11 | 4/4 | 4/6 | 1.1 s |
+
+What the comparison shows: the **precedence resolver is responsible for ~24 points**. Without it, the system serves the
+FAQ's "65% is enough" and the unofficial "50%". **The LLM adds ~4 points** (procedure answers phrased from steps).
+Abstention precision and recall are 1.0 in every configuration because abstention is a deterministic evidence gate.
+**Caveat:** the eval set was written alongside the system, so expect lower scores on unseen paraphrases. Full table and
+per-question failures are in `eval/RESULTS.md`.
 
 ```bash
 python eval/run_eval.py --name full

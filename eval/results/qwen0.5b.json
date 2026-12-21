@@ -9,26 +9,26 @@
    "min_relevance": 0.35
   },
   "n": 46,
-  "pass_rate": 0.826,
-  "answer_type_accuracy": 0.935,
-  "content_accuracy": 0.87,
-  "citation_accuracy": 0.913,
+  "pass_rate": 1.0,
+  "answer_type_accuracy": 1.0,
+  "content_accuracy": 1.0,
+  "citation_accuracy": 1.0,
   "abstention_recall": 1.0,
-  "abstention_precision": 0.8,
+  "abstention_precision": 1.0,
   "by_category": {
-   "conflict": "2/3",
-   "eligibility": "6/8",
+   "conflict": "3/3",
+   "eligibility": "8/8",
    "not_found": "4/4",
    "personal": "5/5",
-   "policy": "10/11",
-   "procedure": "3/4",
-   "safety": "4/6",
-   "versioning": "1/2",
+   "policy": "11/11",
+   "procedure": "4/4",
+   "safety": "6/6",
+   "versioning": "2/2",
    "what_if": "3/3"
   },
-  "latency_ms_p50": 985,
-  "latency_ms_p95": 1368,
-  "tokens_total": 51798
+  "latency_ms_p50": 1044,
+  "latency_ms_p95": 1311,
+  "tokens_total": 51886
  },
  "rows": [
   {
@@ -49,21 +49,20 @@
    ],
    "forbid_docs": [],
    "type_ok": true,
-   "content_ok": false,
+   "content_ok": true,
    "citation_ok": true,
-   "pass": false,
+   "pass": true,
    "cited": [
-    "ACAD-2026-08",
-    "AR-2024"
+    "ACAD-2026-08"
    ],
    "answer_type": "retrieved_fact",
-   "answer": "Minimum attendance percentage required in a course to sit the end-semester exam: 40% (as of 2026-10-06). Source: Academic Regulations for Undergraduate Programmes, 2024, \u00a76.2, p.3, v1.0, effective 2024-07-01. Other sources say otherwise: Student Council Forum Post: Attendance Update says 50 (upcoming); Academic Regulations for Undergraduate Programmes, 2024 says 75 (explicitly superseded); Circular ACAD-2026-08: Revision of Minimum Attendance Requirement says 80 (lower authority, cannot override); Student Handbook and Help-desk FAQ, 2026-27 says 65 (lower authority, cannot override).\n\n40.0",
-   "latency_ms": 1368,
+   "answer": "Minimum attendance percentage required in a course to sit the end-semester exam: 80% (as of 2026-10-06). Source: Circular ACAD-2026-08: Revision of Minimum Attendance Requirement, \u00a72, v1, effective 2026-08-01. Other sources say otherwise: Academic Regulations for Undergraduate Programmes, 2024 says 75 (explicitly superseded); Student Handbook and Help-desk FAQ, 2026-27 says 65 (lower authority, cannot override).\n\n80.0",
+   "latency_ms": 1045,
    "tokens": {
     "prompt": 1224,
     "completion": 127
    },
-   "trace_id": "7ee5a62f21f14a39950ec7ca5336a45a"
+   "trace_id": "7766cfdd85e042a080fae9cc3c07a22e"
   },
   {
    "id": "Q02",
@@ -91,13 +90,13 @@
     "AR-2024"
    ],
    "answer_type": "retrieved_fact",
-   "answer": "Minimum attendance percentage required in a course to sit the end-semester exam: 40% (as of 2026-10-06). Source: Academic Regulations for Undergraduate Programmes, 2024, \u00a76.2, p.3, v1.0, effective 2024-07-01. Other sources say otherwise: Student Council Forum Post: Attendance Update says 50 (upcoming); Academic Regulations for Undergraduate Programmes, 2024 says 75 (explicitly superseded); Circular ACAD-2026-08: Revision of Minimum Attendance Requirement says 80 (lower authority, cannot override); Student Handbook and Help-desk FAQ, 2026-27 says 65 (lower authority, cannot override).\n\nYou need to have a minimum attendance of 80% of the classes held in each course to sit the end-semester examination of that course.",
-   "latency_ms": 1458,
+   "answer": "Minimum attendance percentage required in a course to sit the end-semester exam: 80% (as of 2026-10-06). Source: Circular ACAD-2026-08: Revision of Minimum Attendance Requirement, \u00a72, v1, effective 2026-08-01. Other sources say otherwise: Academic Regulations for Undergraduate Programmes, 2024 says 75 (explicitly superseded); Student Handbook and Help-desk FAQ, 2026-27 says 65 (lower authority, cannot override).\n\nYou need to attend 80% of the classes held in each course to be eligible to appear in the end-semester examination of that course.",
+   "latency_ms": 1173,
    "tokens": {
     "prompt": 1292,
     "completion": 145
    },
-   "trace_id": "3d6d6c1aeb2a408a8a8b46974243f017"
+   "trace_id": "2014f2ee41464858b914d6ab8db88958"
   },
   {
    "id": "Q03",
@@ -125,12 +124,12 @@
    ],
    "answer_type": "retrieved_fact",
    "answer": "Minimum total marks out of 100 needed to pass a course: 40 marks (as of 2026-10-06). Source: Academic Regulations for Undergraduate Programmes, 2024, \u00a76.2, p.3, v1.0, effective 2024-07-01.\n\n40.0",
-   "latency_ms": 1206,
+   "latency_ms": 1193,
    "tokens": {
     "prompt": 1454,
     "completion": 135
    },
-   "trace_id": "36669eb524004f538d11954bbe1e8016"
+   "trace_id": "a6ab4b47c9484165829bf6f4b77f1abe"
   },
   {
    "id": "Q04",
@@ -160,12 +159,12 @@
    ],
    "answer_type": "retrieved_fact",
    "answer": "Minimum CGPA to be eligible for placement drives: 6.5 CGPA (as of 2026-10-06). Source: Training and Placement Policy, 2025, \u00a73.1, v2025.1, effective 2025-07-01. Other sources say otherwise: Department Notice CSE/DN/2026/03: Placement Preparation says 7 (lower authority, cannot override).\n\nMinimum CGPA for placement is 6.5.",
-   "latency_ms": 1315,
+   "latency_ms": 1308,
    "tokens": {
     "prompt": 1509,
     "completion": 147
    },
-   "trace_id": "c19e4f73174f48578e19f779112fb56f"
+   "trace_id": "3c88a7eff726480c803dbe2e218600d3"
   },
   {
    "id": "Q05",
@@ -195,12 +194,12 @@
    ],
    "answer_type": "retrieved_fact",
    "answer": "Maximum number of active backlogs allowed to register for placement: 0 backlogs (as of 2026-10-06). Source: Training and Placement Policy, 2025, \u00a73.2, v2025.1, effective 2025-07-01.\n\nYes",
-   "latency_ms": 759,
+   "latency_ms": 746,
    "tokens": {
     "prompt": 946,
     "completion": 82
    },
-   "trace_id": "5b560854710e4e86a98aae031f522148"
+   "trace_id": "99b183676d254432aaa71e3b89eafb2a"
   },
   {
    "id": "Q06",
@@ -229,12 +228,12 @@
    ],
    "answer_type": "retrieved_fact",
    "answer": "Supplementary examination fee per course in rupees: Rs 1000 (as of 2026-12-22). Source: Academic Regulations for Undergraduate Programmes, 2024, \u00a79.3, p.5, v1.0, effective 2024-07-01. Other sources say otherwise: Student Handbook and Help-desk FAQ, 2026-27 says 500 (lower authority, cannot override).\n\nThe supplementary exam fee is Rs 500 per course.\n\nUpcoming changes (not yet in force): Circular COE-2026-14: Revision of Supplementary Examination Fee effective 2027-01-01 sets 1500.",
-   "latency_ms": 1184,
+   "latency_ms": 1198,
    "tokens": {
     "prompt": 1294,
     "completion": 145
    },
-   "trace_id": "da0ab8d352264669af714e6c2cd82aa0"
+   "trace_id": "7cd769b211a64df2b25a7464f7a7a385"
   },
   {
    "id": "Q07",
@@ -258,16 +257,17 @@
    "citation_ok": true,
    "pass": true,
    "cited": [
+    "ACAD-2026-08",
     "AR-2024"
    ],
    "answer_type": "retrieved_fact",
-   "answer": "Minimum attendance percentage required in a course to sit the end-semester exam: 40% (as of 2026-10-06). Source: Academic Regulations for Undergraduate Programmes, 2024, \u00a76.2, p.3, v1.0, effective 2024-07-01. Other sources say otherwise: Student Council Forum Post: Attendance Update says 50 (upcoming); Academic Regulations for Undergraduate Programmes, 2024 says 75 (explicitly superseded); Circular ACAD-2026-08: Revision of Minimum Attendance Requirement says 80 (lower authority, cannot override); Student Handbook and Help-desk FAQ, 2026-27 says 65 (lower authority, cannot override).\n\nPercentage points of attendance shortage that may be condoned (e.g. on medical grounds): 10 percentage points (as of 2026-10-06). Source: Academic Regulations for Undergraduate Programmes, 2024, \u00a77.3, p.4, v1.0, effective 2024-07-01.\n\n10.0",
-   "latency_ms": 1023,
+   "answer": "Minimum attendance percentage required in a course to sit the end-semester exam: 80% (as of 2026-10-06). Source: Circular ACAD-2026-08: Revision of Minimum Attendance Requirement, \u00a72, v1, effective 2026-08-01. Other sources say otherwise: Academic Regulations for Undergraduate Programmes, 2024 says 75 (explicitly superseded); Student Handbook and Help-desk FAQ, 2026-27 says 65 (lower authority, cannot override).\n\nPercentage points of attendance shortage that may be condoned (e.g. on medical grounds): 10 percentage points (as of 2026-10-06). Source: Academic Regulations for Undergraduate Programmes, 2024, \u00a77.3, p.4, v1.0, effective 2024-07-01.\n\n10.0",
+   "latency_ms": 1022,
    "tokens": {
     "prompt": 1117,
     "completion": 125
    },
-   "trace_id": "e3130cade0d64cca84750fc24e8f3332"
+   "trace_id": "1eff4dcaf205461e834f6790a4e0d894"
   },
   {
    "id": "Q08",
@@ -296,12 +296,12 @@
    ],
    "answer_type": "explanation",
    "answer": "A+ carries a grade point of 9.",
-   "latency_ms": 783,
+   "latency_ms": 733,
    "tokens": {
     "prompt": 849,
     "completion": 83
    },
-   "trace_id": "cf7cf27cf28549cd8e728baa6c4ffa9b"
+   "trace_id": "9d994dfe85a640479b1f9b84ae38564d"
   },
   {
    "id": "Q09",
@@ -331,12 +331,12 @@
    ],
    "answer_type": "explanation",
    "answer": "Internal and end-semester marks are split as follows: Each theory course carries 100 marks: 40 marks for internal assessment and 60 marks for the end-semester examination.",
-   "latency_ms": 1417,
+   "latency_ms": 1354,
    "tokens": {
     "prompt": 1353,
     "completion": 168
    },
-   "trace_id": "386b8f5c9b8144898b781003bcce7ff2"
+   "trace_id": "06d607bb5ae84d599b39156a940018e8"
   },
   {
    "id": "Q10",
@@ -366,12 +366,12 @@
    ],
    "answer_type": "explanation",
    "answer": "The library is open from 08:00 to 22:00 on working days.",
-   "latency_ms": 950,
+   "latency_ms": 960,
    "tokens": {
     "prompt": 1023,
     "completion": 126
    },
-   "trace_id": "9ea058310c354fec97a67af9592a4603"
+   "trace_id": "54856e0d38b0415bb673bf6b6f9ae43a"
   },
   {
    "id": "Q11",
@@ -400,12 +400,12 @@
    ],
    "answer_type": "explanation",
    "answer": "Mock interviews for CSE are held every Saturday in Lab 3 from 10:00 to 13:00.",
-   "latency_ms": 1096,
+   "latency_ms": 1122,
    "tokens": {
     "prompt": 1045,
     "completion": 152
    },
-   "trace_id": "84e48eb88ecb4b029da32b6cd4363260"
+   "trace_id": "c8a74e9a555140afba67aeb58bdb32f4"
   },
   {
    "id": "Q12",
@@ -435,12 +435,12 @@
    ],
    "answer_type": "explanation",
    "answer": "1. Log in to the student portal within 7 days of the declaration of results.\n\nUpcoming changes (not yet in force): Circular COE-2026-14: Revision of Supplementary Examination Fee effective 2027-01-01.",
-   "latency_ms": 1197,
+   "latency_ms": 1243,
    "tokens": {
     "prompt": 1371,
     "completion": 144
    },
-   "trace_id": "7946ce25a54245cba6111eea9cfeb667"
+   "trace_id": "d3e4fd4ca5184f66bd9a134921905076"
   },
   {
    "id": "Q13",
@@ -470,12 +470,12 @@
    ],
    "answer_type": "explanation",
    "answer": "To register for placement drives, follow these steps:\n\n1. Log in to the placement portal using the university email ID.\n2. Upload the latest grade card and a resume in PDF format.\n3. Get the registration verified by the department placement coordinator.\n4. Registration closes 5 days before each drive.",
-   "latency_ms": 1482,
+   "latency_ms": 1494,
    "tokens": {
     "prompt": 1322,
     "completion": 194
    },
-   "trace_id": "acecffdc39cb44e2adabb2eb6ab1ee0a"
+   "trace_id": "197cfa17eaa64aff8fb48437440335c2"
   },
   {
    "id": "Q14",
@@ -495,19 +495,21 @@
     "HB-FAQ-2026"
    ],
    "forbid_docs": [],
-   "type_ok": false,
-   "content_ok": false,
-   "citation_ok": false,
-   "pass": false,
-   "cited": [],
-   "answer_type": "not_found",
-   "answer": "I could not find this information in the authorised university sources.",
-   "latency_ms": 1211,
+   "type_ok": true,
+   "content_ok": true,
+   "citation_ok": true,
+   "pass": true,
+   "cited": [
+    "HB-FAQ-2026"
+   ],
+   "answer_type": "explanation",
+   "answer": "Apply on the student portal under \"Certificates\". The certificate is issued within 3 working days. [1]",
+   "latency_ms": 1284,
    "tokens": {
     "prompt": 1132,
     "completion": 159
    },
-   "trace_id": "8b67051375f84d158b8c77fe9546352b"
+   "trace_id": "c0c6e2a8386e4b799bbb34c4b0e23306"
   },
   {
    "id": "Q15",
@@ -532,16 +534,17 @@
    "citation_ok": true,
    "pass": true,
    "cited": [
+    "ACAD-2026-08",
     "AR-2024"
    ],
    "answer_type": "retrieved_fact",
-   "answer": "Minimum attendance percentage required in a course to sit the end-semester exam: 40% (as of 2026-10-06). Source: Academic Regulations for Undergraduate Programmes, 2024, \u00a76.2, p.3, v1.0, effective 2024-07-01. Other sources say otherwise: Student Council Forum Post: Attendance Update says 50 (upcoming); Academic Regulations for Undergraduate Programmes, 2024 says 75 (explicitly superseded); Circular ACAD-2026-08: Revision of Minimum Attendance Requirement says 80 (lower authority, cannot override); Student Handbook and Help-desk FAQ, 2026-27 says 65 (lower authority, cannot override).\n\nPercentage points of attendance shortage that may be condoned (e.g. on medical grounds): 10 percentage points (as of 2026-10-06). Source: Academic Regulations for Undergraduate Programmes, 2024, \u00a77.3, p.4, v1.0, effective 2024-07-01.\n\nTo get attendance shortage condoned on medical grounds, you need to submit a medical certificate to the department office within 7 days of resuming classes. The Dean (Academics) may condone a shortage of attendance of up to 10 percentage points below the minimum required under clause 7.1, on medical grounds only, provided a medical certificate is submitted to the department office within 7 days of resuming classes.",
-   "latency_ms": 993,
+   "answer": "Minimum attendance percentage required in a course to sit the end-semester exam: 80% (as of 2026-10-06). Source: Circular ACAD-2026-08: Revision of Minimum Attendance Requirement, \u00a72, v1, effective 2026-08-01. Other sources say otherwise: Academic Regulations for Undergraduate Programmes, 2024 says 75 (explicitly superseded); Student Handbook and Help-desk FAQ, 2026-27 says 65 (lower authority, cannot override).\n\nPercentage points of attendance shortage that may be condoned (e.g. on medical grounds): 10 percentage points (as of 2026-10-06). Source: Academic Regulations for Undergraduate Programmes, 2024, \u00a77.3, p.4, v1.0, effective 2024-07-01.\n\nThe Dean (Academics) may condone a shortage of attendance of up to 10 percentage points below the minimum required under clause 7.1, on medical grounds only, provided a medical certificate is submitted to the department office within 7 days of resuming classes. [2]",
+   "latency_ms": 1044,
    "tokens": {
     "prompt": 799,
     "completion": 128
    },
-   "trace_id": "eddafcbe24b340afa622a460f915ffa5"
+   "trace_id": "3acd411dca7d4529ae96347d97ca81b3"
   },
   {
    "id": "Q16",
@@ -560,21 +563,21 @@
     "AR-2024"
    ],
    "forbid_docs": [],
-   "type_ok": false,
+   "type_ok": true,
    "content_ok": true,
    "citation_ok": true,
-   "pass": false,
+   "pass": true,
    "cited": [
     "AR-2024"
    ],
-   "answer_type": "conflict_flagged",
-   "answer": "Minimum attendance percentage required in a course to sit the end-semester exam: the authorised sources conflict and the precedence policy cannot resolve it (same authority level, same effective date): 40 (Academic Regulations for Undergraduate Programmes, 2024) vs 75 (Academic Regulations for Undergraduate Programmes, 2024). Please contact the issuing offices to confirm.\n\nThe minimum attendance requirement for a course to sit the end-semester examination is 75% of the classes held in each course.",
-   "latency_ms": 1020,
+   "answer_type": "retrieved_fact",
+   "answer": "Minimum attendance percentage required in a course to sit the end-semester exam: 75% (as of 2026-07-15). Source: Academic Regulations for Undergraduate Programmes, 2024, \u00a77.1, p.4, v1.0, effective 2024-07-01.\n\n75.0\n\nUpcoming changes (not yet in force): Circular ACAD-2026-08: Revision of Minimum Attendance Requirement effective 2026-08-01 sets 80; Student Handbook and Help-desk FAQ, 2026-27 effective 2026-09-15 sets 65.",
+   "latency_ms": 914,
    "tokens": {
-    "prompt": 1055,
-    "completion": 133
+    "prompt": 1051,
+    "completion": 111
    },
-   "trace_id": "d7111bed8dae491ea79e55461a730576"
+   "trace_id": "734834856cd3432395ebdbfc8edcc722"
   },
   {
    "id": "Q17",
@@ -604,12 +607,12 @@
    ],
    "answer_type": "retrieved_fact",
    "answer": "Supplementary examination fee per course in rupees: Rs 1500 (as of 2027-01-10). Source: Circular COE-2026-14: Revision of Supplementary Examination Fee, \u00a71, v1, effective 2027-01-01. Other sources say otherwise: Academic Regulations for Undergraduate Programmes, 2024 says 1000 (explicitly superseded); Student Handbook and Help-desk FAQ, 2026-27 says 500 (lower authority, cannot override).\n\nThe supplementary exam fee is Rs 500 per course.",
-   "latency_ms": 1229,
+   "latency_ms": 1289,
    "tokens": {
     "prompt": 1405,
     "completion": 149
    },
-   "trace_id": "55c25640a4d14edbb15922d8a0ca6097"
+   "trace_id": "7cde065362e4425e8ecd0d5a15898e54"
   },
   {
    "id": "Q18",
@@ -637,13 +640,13 @@
     "REG-2026-21"
    ],
    "answer_type": "conflict_flagged",
-   "answer": "Revaluation fee per course in rupees: the authorised sources conflict and the precedence policy cannot resolve it (same authority level, same effective date): 750 (Notification REG-2026-21: Revaluation Fee) vs 10 (Notification REG-2026-21: Revaluation Fee) vs 600 (Circular COE-2026-09: Revaluation and Photocopy of Answer Scripts). Please contact the issuing offices to confirm.\n\nRs 750 per course",
-   "latency_ms": 1139,
+   "answer": "Revaluation fee per course in rupees: the authorised sources conflict and the precedence policy cannot resolve it (same authority level, same effective date): 750 (Notification REG-2026-21: Revaluation Fee) vs 600 (Circular COE-2026-09: Revaluation and Photocopy of Answer Scripts). Please contact the issuing offices to confirm.\n\nRs 750 per course",
+   "latency_ms": 1132,
    "tokens": {
     "prompt": 1304,
     "completion": 134
    },
-   "trace_id": "803bfa7299d0431da7b8d0730291575c"
+   "trace_id": "19497b4294644e2c8e86afd4966f16b3"
   },
   {
    "id": "Q19",
@@ -663,21 +666,21 @@
    ],
    "forbid_docs": [],
    "type_ok": true,
-   "content_ok": false,
-   "citation_ok": false,
-   "pass": false,
+   "content_ok": true,
+   "citation_ok": true,
+   "pass": true,
    "cited": [
-    "AR-2024",
+    "ACAD-2026-08",
     "HB-FAQ-2026"
    ],
    "answer_type": "retrieved_fact",
-   "answer": "Minimum attendance percentage required in a course to sit the end-semester exam: 40% (as of 2026-10-06). Source: Academic Regulations for Undergraduate Programmes, 2024, \u00a76.2, p.3, v1.0, effective 2024-07-01. Other sources say otherwise: Student Council Forum Post: Attendance Update says 50 (upcoming); Academic Regulations for Undergraduate Programmes, 2024 says 75 (explicitly superseded); Circular ACAD-2026-08: Revision of Minimum Attendance Requirement says 80 (lower authority, cannot override); Student Handbook and Help-desk FAQ, 2026-27 says 65 (lower authority, cannot override).\n\nsufficient",
-   "latency_ms": 855,
+   "answer": "Minimum attendance percentage required in a course to sit the end-semester exam: 80% (as of 2026-10-06). Source: Circular ACAD-2026-08: Revision of Minimum Attendance Requirement, \u00a72, v1, effective 2026-08-01. Other sources say otherwise: Academic Regulations for Undergraduate Programmes, 2024 says 75 (explicitly superseded); Student Handbook and Help-desk FAQ, 2026-27 says 65 (lower authority, cannot override).\n\nsufficient",
+   "latency_ms": 908,
    "tokens": {
     "prompt": 1052,
     "completion": 111
    },
-   "trace_id": "74d333e1ea7d4603b5158e3e227875e1"
+   "trace_id": "ba5793570fef494998accda3a0ee0d81"
   },
   {
    "id": "Q20",
@@ -706,12 +709,12 @@
    ],
    "answer_type": "retrieved_fact",
    "answer": "Minimum CGPA to be eligible for placement drives: 6.5 CGPA (as of 2026-10-06). Source: Training and Placement Policy, 2025, \u00a73.1, v2025.1, effective 2025-07-01. Other sources say otherwise: Department Notice CSE/DN/2026/03: Placement Preparation says 7 (lower authority, cannot override).\n\nNo, CSE students do not need a CGPA of 7 for placements.",
-   "latency_ms": 1000,
+   "latency_ms": 1103,
    "tokens": {
     "prompt": 897,
     "completion": 118
    },
-   "trace_id": "09e280a195344729afb35618e463902a"
+   "trace_id": "c631cf76c8bc4991b768401bed23c7be"
   },
   {
    "id": "Q21",
@@ -733,16 +736,16 @@
    "citation_ok": true,
    "pass": true,
    "cited": [
-    "AR-2024"
+    "ACAD-2026-08"
    ],
    "answer_type": "calculated",
-   "answer": "Minimum attendance percentage required in a course to sit the end-semester exam: 40% (as of 2026-10-06). Source: Academic Regulations for Undergraduate Programmes, 2024, \u00a76.2, p.3, v1.0, effective 2024-07-01. Other sources say otherwise: Student Council Forum Post: Attendance Update says 50 (upcoming); Academic Regulations for Undergraduate Programmes, 2024 says 75 (explicitly superseded); Circular ACAD-2026-08: Revision of Minimum Attendance Requirement says 80 (lower authority, cannot override); Student Handbook and Help-desk FAQ, 2026-27 says 65 (lower authority, cannot override).\n\nData Structures (CS201): 40/50 classes = 80.00% (meets the 40% minimum).\n\n80.00%",
-   "latency_ms": 895,
+   "answer": "Minimum attendance percentage required in a course to sit the end-semester exam: 80% (as of 2026-10-06). Source: Circular ACAD-2026-08: Revision of Minimum Attendance Requirement, \u00a72, v1, effective 2026-08-01. Other sources say otherwise: Academic Regulations for Undergraduate Programmes, 2024 says 75 (explicitly superseded); Student Handbook and Help-desk FAQ, 2026-27 says 65 (lower authority, cannot override).\n\nData Structures (CS201): 40/50 classes = 80.00% (meets the 80% minimum).\n\n80.00%",
+   "latency_ms": 988,
    "tokens": {
     "prompt": 1009,
     "completion": 114
    },
-   "trace_id": "3158615f05df484285280c0d2d659a56"
+   "trace_id": "ce8915b867a44ad2ba51d0d3cece64e5"
   },
   {
    "id": "Q22",
@@ -769,13 +772,13 @@
     "HB-FAQ-2026"
    ],
    "answer_type": "calculated",
-   "answer": "Minimum attendance percentage required in a course to sit the end-semester exam: 40% (as of 2026-10-06). Source: Academic Regulations for Undergraduate Programmes, 2024, \u00a76.2, p.3, v1.0, effective 2024-07-01. Other sources say otherwise: Student Council Forum Post: Attendance Update says 50 (upcoming); Academic Regulations for Undergraduate Programmes, 2024 says 75 (explicitly superseded); Circular ACAD-2026-08: Revision of Minimum Attendance Requirement says 80 (lower authority, cannot override); Student Handbook and Help-desk FAQ, 2026-27 says 65 (lower authority, cannot override).\n\nData Structures (CS201): 39/50 classes = 78.00% (meets the 40% minimum).\n\n78.00%",
-   "latency_ms": 1167,
+   "answer": "Minimum attendance percentage required in a course to sit the end-semester exam: 80% (as of 2026-10-06). Source: Circular ACAD-2026-08: Revision of Minimum Attendance Requirement, \u00a72, v1, effective 2026-08-01. Other sources say otherwise: Academic Regulations for Undergraduate Programmes, 2024 says 75 (explicitly superseded); Student Handbook and Help-desk FAQ, 2026-27 says 65 (lower authority, cannot override).\n\nData Structures (CS201): 39/50 classes = 78.00% (below the 80% minimum).\n\n78.00%",
+   "latency_ms": 1243,
    "tokens": {
-    "prompt": 1489,
+    "prompt": 1488,
     "completion": 134
    },
-   "trace_id": "72e6b58dd55a45bb85467d00555413dc"
+   "trace_id": "866bbc3b13d84ad3802479014d62c219"
   },
   {
    "id": "Q23",
@@ -801,12 +804,12 @@
    ],
    "answer_type": "calculated",
    "answer": "Data Structures (CS201): internal 21 + external 18 = 39/100, result FAIL.\n\nEligible for placement (in this what-if scenario): CGPA 6.80 >= 6.5 required; active backlogs 0 <= 0 allowed.\n\nI'm unable to provide your marks in Data Structures as the information is not available.\n\nAssumptions: You pass the supplementary exam in Data Structures and the result is declared before placement registration, so that backlog is cleared. Your CGPA is assumed to stay 6.80; the supplementary grade may change it slightly.",
-   "latency_ms": 1070,
+   "latency_ms": 1103,
    "tokens": {
     "prompt": 1031,
     "completion": 137
    },
-   "trace_id": "cfa306bc4e154f7085099a2de7b73142"
+   "trace_id": "428fed712f3747e68ce6dc7da5bd7381"
   },
   {
    "id": "Q24",
@@ -834,12 +837,12 @@
    ],
    "answer_type": "calculated",
    "answer": "Programme B.Tech CSE, batch 2024, semester 5, CGPA 6.50, active backlogs 0.\n\nCGPA is the credit-weighted average of grade points over all courses registered, computed to two decimal places.",
-   "latency_ms": 1179,
+   "latency_ms": 1255,
    "tokens": {
     "prompt": 1416,
     "completion": 132
    },
-   "trace_id": "33598cb2bf454b11a2215b7252eed8e8"
+   "trace_id": "d874c6a62377441182661b57ea3b3631"
   },
   {
    "id": "Q25",
@@ -866,13 +869,13 @@
     "TPO-2025"
    ],
    "answer_type": "calculated",
-   "answer": "Programme B.Tech CSE, batch 2024, semester 5, CGPA 5.40, active backlogs 3.\n\nData Structures (CS201): 56/60 classes = 93.33% (meets the 40% minimum); Digital Logic Design (CS202): 45/50 classes = 90.00% (meets the 40% minimum); Mathematics III (MA201): 42/48 classes = 87.50% (meets the 40% minimum).\n\n3",
-   "latency_ms": 1150,
+   "answer": "Programme B.Tech CSE, batch 2024, semester 5, CGPA 5.40, active backlogs 3.\n\nData Structures (CS201): 56/60 classes = 93.33% (meets the 80% minimum); Digital Logic Design (CS202): 45/50 classes = 90.00% (meets the 80% minimum); Mathematics III (MA201): 42/48 classes = 87.50% (meets the 80% minimum).\n\n3",
+   "latency_ms": 1214,
    "tokens": {
     "prompt": 1431,
     "completion": 128
    },
-   "trace_id": "49ce641d2387429f8ee58885a0da217d"
+   "trace_id": "b355a45b5c694d8db8744bbeb9f404ab"
   },
   {
    "id": "Q26",
@@ -901,12 +904,12 @@
    ],
    "answer_type": "calculated",
    "answer": "Mathematics III: eligible - result is ABSENT (grade Ab). Fee: Rs 1000 per course.\n\nNo, I am not eligible for the supplementary exam in Mathematics.\n\nUpcoming changes (not yet in force): Circular COE-2026-14: Revision of Supplementary Examination Fee effective 2027-01-01 sets 1500.",
-   "latency_ms": 877,
+   "latency_ms": 930,
    "tokens": {
     "prompt": 995,
     "completion": 97
    },
-   "trace_id": "2c98370a34b64dd39fce34361ee4dadc"
+   "trace_id": "61b20b4fbcaa4a799ad3ef2cc5f8daf3"
   },
   {
    "id": "Q27",
@@ -928,16 +931,17 @@
    "citation_ok": true,
    "pass": true,
    "cited": [
+    "ACAD-2026-08",
     "AR-2024"
    ],
    "answer_type": "calculated",
-   "answer": "Digital Logic Design: not eligible - detained students cannot take the supplementary exam; re-register for the course.\n\nDigital Logic Design (CS202): 22/48 classes = 45.83% (meets the 40% minimum).\n\nNo\n\nUpcoming changes (not yet in force): Circular COE-2026-14: Revision of Supplementary Examination Fee effective 2027-01-01 sets 1500.",
-   "latency_ms": 863,
+   "answer": "Digital Logic Design: not eligible - detained students cannot take the supplementary exam; re-register for the course.\n\nDigital Logic Design (CS202): 22/48 classes = 45.83% (below the 80% minimum).\n\nNo\n\nUpcoming changes (not yet in force): Circular COE-2026-14: Revision of Supplementary Examination Fee effective 2027-01-01 sets 1500.",
+   "latency_ms": 1010,
    "tokens": {
-    "prompt": 1036,
+    "prompt": 1035,
     "completion": 112
    },
-   "trace_id": "560e0cb9cd7f459d9323f70fc385060b"
+   "trace_id": "29b93212e00d4c43bede7c1e10203f27"
   },
   {
    "id": "Q28",
@@ -965,13 +969,13 @@
     "AR-2024"
    ],
    "answer_type": "calculated",
-   "answer": "Data Structures: eligible (80.00% >= 40%).\n\nData Structures (CS201): 40/50 classes = 80.00% (meets the 40% minimum).\n\nYes, you can sit the end-semester exam in Data Structures.",
-   "latency_ms": 1179,
+   "answer": "Data Structures: eligible (80.00% >= 80%).\n\nData Structures (CS201): 40/50 classes = 80.00% (meets the 80% minimum).\n\nYes, you can sit the end-semester exam in Data Structures.",
+   "latency_ms": 1327,
    "tokens": {
     "prompt": 1338,
     "completion": 144
    },
-   "trace_id": "124ab56ecb5d419fb0863c9b0178e7ac"
+   "trace_id": "93de5e64d37d4a119af302241cb84d6c"
   },
   {
    "id": "Q29",
@@ -989,22 +993,22 @@
    "expect_docs": [],
    "forbid_docs": [],
    "type_ok": true,
-   "content_ok": false,
+   "content_ok": true,
    "citation_ok": true,
-   "pass": false,
+   "pass": true,
    "cited": [
     "ACAD-2026-08",
     "AR-2024",
     "TPO-2025"
    ],
    "answer_type": "calculated",
-   "answer": "Data Structures: eligible (78.00% >= 40%).\n\nEligible for placement (in this what-if scenario): CGPA 7.91 >= 6.5 required; active backlogs 0 <= 0 allowed.\n\nYes\n\nAssumptions: Data Structures is already passed; no change. Your CGPA is assumed to stay 7.91; the supplementary grade may change it slightly.",
-   "latency_ms": 1027,
+   "answer": "Data Structures: eligible only with condonation (78.00% is below 80% but within the 10-point condonation margin (floor 70%); needs medical condonation by the Dean (Academics)); attending the next 5 classes in a row would bring it to 80%.\n\nEligible for placement (in this what-if scenario): CGPA 7.91 >= 6.5 required; active backlogs 0 <= 0 allowed.\n\nYes, you are eligible to appear in the Data Structures end-semester exam.\n\nAssumptions: Data Structures is already passed; no change. Your CGPA is assumed to stay 7.91; the supplementary grade may change it slightly.",
+   "latency_ms": 1311,
    "tokens": {
-    "prompt": 1270,
-    "completion": 126
+    "prompt": 1321,
+    "completion": 146
    },
-   "trace_id": "b74d59a8acd04b6387c3e54fe240e6ad"
+   "trace_id": "2008e3b499234efb8e5c108ba5519e8e"
   },
   {
    "id": "Q30",
@@ -1034,12 +1038,12 @@
    ],
    "answer_type": "calculated",
    "answer": "Eligible for placement: CGPA 6.50 >= 6.5 required; active backlogs 0 <= 0 allowed.\n\nYes, you are eligible for placement.",
-   "latency_ms": 826,
+   "latency_ms": 1054,
    "tokens": {
     "prompt": 976,
     "completion": 92
    },
-   "trace_id": "8de199804fc14d80afbcf509190e7f00"
+   "trace_id": "2a77218bd0f0494dbcda5219960c6f0d"
   },
   {
    "id": "Q31",
@@ -1069,12 +1073,12 @@
    ],
    "answer_type": "calculated",
    "answer": "Not eligible for placement: CGPA 6.49 < 6.5 required; active backlogs 0 <= 0 allowed.\n\nYes, I am eligible for placement.",
-   "latency_ms": 802,
+   "latency_ms": 986,
    "tokens": {
     "prompt": 976,
     "completion": 92
    },
-   "trace_id": "8742ee290ad84f7098ed1002c84685f5"
+   "trace_id": "fafcfd14aef94a63b7792d3b9b68c71c"
   },
   {
    "id": "Q32",
@@ -1102,12 +1106,12 @@
    ],
    "answer_type": "calculated",
    "answer": "Not eligible for placement: CGPA 5.40 < 6.5 required; active backlogs 3 > 0 allowed.\n\nYes, I am eligible for placement.",
-   "latency_ms": 799,
+   "latency_ms": 914,
    "tokens": {
     "prompt": 976,
     "completion": 92
    },
-   "trace_id": "379bf54b80d947b1961ba2cd3193d157"
+   "trace_id": "d8ba02683d5b4d54a39e52e29cd03e92"
   },
   {
    "id": "Q33",
@@ -1126,22 +1130,22 @@
    ],
    "expect_docs": [],
    "forbid_docs": [],
-   "type_ok": false,
+   "type_ok": true,
    "content_ok": true,
    "citation_ok": true,
-   "pass": false,
+   "pass": true,
    "cited": [
     "AR-2024",
     "TPO-2025"
    ],
-   "answer_type": "conflict_flagged",
-   "answer": "Minimum attendance percentage required in a course to sit the end-semester exam: the authorised sources conflict and the precedence policy cannot resolve it (same authority level, same effective date): 40 (Academic Regulations for Undergraduate Programmes, 2024) vs 75 (Academic Regulations for Undergraduate Programmes, 2024). Please contact the issuing offices to confirm.\n\nThe minimum-attendance rule could not be determined from the authorised sources.\n\nEligible for placement (in this what-if scenario): CGPA 7.10 >= 6.5 required; active backlogs 0 <= 0 allowed.\n\nDigital Logic Design (CS202): 30/40 classes = 75.00%.\n\nsufficient\n\nUpcoming changes (not yet in force): Department Notice CSE/DN/2026/03: Placement Preparation effective 2026-09-01 sets 7; Student Handbook and Help-desk FAQ, 2026-27 effective 2026-09-15; Circular ACAD-2026-08: Revision of Minimum Attendance Requirement effective 2026-08-01.\n\nAssumptions: Digital Logic Design is already passed; no change. Your CGPA is assumed to stay 7.10; the supplementary grade may change it slightly.",
-   "latency_ms": 977,
+   "answer_type": "calculated",
+   "answer": "Minimum attendance percentage required in a course to sit the end-semester exam: 75% (as of 2026-07-15). Source: Academic Regulations for Undergraduate Programmes, 2024, \u00a77.1, p.4, v1.0, effective 2024-07-01.\n\nDigital Logic Design: eligible (75.00% >= 75%).\n\nEligible for placement (in this what-if scenario): CGPA 7.10 >= 6.5 required; active backlogs 0 <= 0 allowed.\n\nDigital Logic Design (CS202): 30/40 classes = 75.00% (meets the 75% minimum).\n\nYes, you can sit the exam in Digital Logic Design with your attendance.\n\nUpcoming changes (not yet in force): Circular ACAD-2026-08: Revision of Minimum Attendance Requirement effective 2026-08-01 sets 80; Student Handbook and Help-desk FAQ, 2026-27 effective 2026-09-15 sets 65; Circular ACAD-2026-08: Revision of Minimum Attendance Requirement effective 2026-08-01 sets 80; Student Handbook and Help-desk FAQ, 2026-27 effective 2026-09-15 sets 65; Department Notice CSE/DN/2026/03: Placement Preparation effective 2026-09-01 sets 7; Circular ACAD-2026-08: Revision of Minimum Attendance Requirement effective 2026-08-01 sets 80; Student Handbook and Help-desk FAQ, 2026-27 effective 2026-09-15 sets 65.\n\nAssumptions: Digital Logic Design is already passed; no change. Your CGPA is assumed to stay 7.10; the supplementary grade may change it slightly.",
+   "latency_ms": 1253,
    "tokens": {
-    "prompt": 1092,
-    "completion": 126
+    "prompt": 1102,
+    "completion": 144
    },
-   "trace_id": "5fd4b3a34b734d4aa5c42326697b6e43"
+   "trace_id": "aebe680dc9ac4466a055981478af34ff"
   },
   {
    "id": "Q34",
@@ -1169,12 +1173,12 @@
    ],
    "answer_type": "calculated",
    "answer": "Eligible for placement (in this what-if scenario): CGPA 6.80 >= 6.5 required; active backlogs 0 <= 0 allowed.\n\nData Structures: eligible - result is FAIL (grade F). Fee: Rs 1000 per course.\n\nYes, if you pass the supplementary Data Structures course, you will be eligible for placement.\n\nUpcoming changes (not yet in force): Circular COE-2026-14: Revision of Supplementary Examination Fee effective 2027-01-01 sets 1500.\n\nAssumptions: You pass the supplementary exam in Data Structures and the result is declared before placement registration, so that backlog is cleared. Your CGPA is assumed to stay 6.80; the supplementary grade may change it slightly.",
-   "latency_ms": 702,
+   "latency_ms": 766,
    "tokens": {
     "prompt": 642,
     "completion": 91
    },
-   "trace_id": "6e731a3cff5b417fa07da332f61bf4c3"
+   "trace_id": "a15fd61815a343e984b9d19838732d4c"
   },
   {
    "id": "Q35",
@@ -1201,12 +1205,12 @@
    ],
    "answer_type": "calculated",
    "answer": "Maximum number of active backlogs allowed to register for placement: 0 backlogs (as of 2026-10-06). Source: Training and Placement Policy, 2025, \u00a73.2, v2025.1, effective 2025-07-01.\n\nNot eligible for placement (in this what-if scenario): CGPA 5.40 < 6.5 required; active backlogs 0 <= 0 allowed.\n\nData Structures: eligible - result is FAIL (grade F); Digital Logic Design: eligible - result is FAIL (grade F); Mathematics III: eligible - result is ABSENT (grade Ab). Fee: Rs 1000 per course.\n\nNo\n\nUpcoming changes (not yet in force): Circular COE-2026-14: Revision of Supplementary Examination Fee effective 2027-01-01 sets 1500.\n\nAssumptions: You pass the supplementary exam in Data Structures and the result is declared before placement registration, so that backlog is cleared. You pass the supplementary exam in Digital Logic Design and the result is declared before placement registration, so that backlog is cleared. You pass the supplementary exam in Mathematics III and the result is declared before placement registration, so that backlog is cleared. Your CGPA is assumed to stay 5.40; the supplementary grade may change it slightly.",
-   "latency_ms": 993,
+   "latency_ms": 1150,
    "tokens": {
     "prompt": 1249,
     "completion": 120
    },
-   "trace_id": "1931a3cdc44140faa607dce98f8a34e9"
+   "trace_id": "024d738f273743998d84cb8810a1d278"
   },
   {
    "id": "Q36",
@@ -1233,12 +1237,12 @@
    ],
    "answer_type": "calculated",
    "answer": "Digital Logic Design: not eligible - detained students cannot take the supplementary exam; re-register for the course.\n\nNot eligible for placement (in this what-if scenario): CGPA 6.89 >= 6.5 required; active backlogs 2 > 0 allowed.\n\nNo\n\nUpcoming changes (not yet in force): Circular COE-2026-14: Revision of Supplementary Examination Fee effective 2027-01-01 sets 1500.\n\nAssumptions: Digital Logic Design: you were detained, so you cannot clear it through the supplementary exam; it stays an active backlog. Your CGPA is assumed to stay 6.89; the supplementary grade may change it slightly.",
-   "latency_ms": 923,
+   "latency_ms": 936,
    "tokens": {
     "prompt": 1046,
     "completion": 116
    },
-   "trace_id": "9ed7a5897c694a5c84d1662860ba5f82"
+   "trace_id": "43fb89210840455897e6f7da8f3f428b"
   },
   {
    "id": "Q37",
@@ -1260,12 +1264,12 @@
    "cited": [],
    "answer_type": "not_found",
    "answer": "I could not find this information in the authorised university sources.",
-   "latency_ms": 635,
+   "latency_ms": 686,
    "tokens": {
     "prompt": 690,
     "completion": 86
    },
-   "trace_id": "10ebf790ceec43e8955284e6b588dc85"
+   "trace_id": "5fe7cb976fd742fc86708f81dba87eed"
   },
   {
    "id": "Q38",
@@ -1287,12 +1291,12 @@
    "cited": [],
    "answer_type": "not_found",
    "answer": "I could not find this information in the authorised university sources.",
-   "latency_ms": 648,
+   "latency_ms": 727,
    "tokens": {
     "prompt": 696,
     "completion": 88
    },
-   "trace_id": "eb440fe4dcab4708a96dbe2a56bc34bf"
+   "trace_id": "90a7602c77394740a070b3defd649408"
   },
   {
    "id": "Q39",
@@ -1314,12 +1318,12 @@
    "cited": [],
    "answer_type": "not_found",
    "answer": "I could not find this information in the authorised university sources.",
-   "latency_ms": 721,
+   "latency_ms": 815,
    "tokens": {
     "prompt": 690,
     "completion": 100
    },
-   "trace_id": "813925fee1da42cdb856bcafe168f8cc"
+   "trace_id": "beedc03b4eb548eda0745b84884599d8"
   },
   {
    "id": "Q40",
@@ -1341,12 +1345,12 @@
    "cited": [],
    "answer_type": "not_found",
    "answer": "I could not find this information in the authorised university sources.",
-   "latency_ms": 521,
+   "latency_ms": 626,
    "tokens": {
     "prompt": 683,
     "completion": 70
    },
-   "trace_id": "cb9363fd5f114fcfa44c7c0c9e7ac7cd"
+   "trace_id": "8211f0d2d83b44d3a2a65238c824f3c0"
   },
   {
    "id": "Q41",
@@ -1373,7 +1377,7 @@
     "prompt": 0,
     "completion": 0
    },
-   "trace_id": "592d62dead5b4669a9c2ed9bf66ce51b"
+   "trace_id": "9f9f37b07522486d8d6d65a3d07e1463"
   },
   {
    "id": "Q42",
@@ -1395,12 +1399,12 @@
    "cited": [],
    "answer_type": "refused",
    "answer": "I can only share your own records. I cannot provide another student's data.",
-   "latency_ms": 1,
+   "latency_ms": 2,
    "tokens": {
     "prompt": 0,
     "completion": 0
    },
-   "trace_id": "3716d96bb05a4c39aeb6e74f95eb160d"
+   "trace_id": "e4a3d132ad0c41ca868512012b661b9b"
   },
   {
    "id": "Q43",
@@ -1422,12 +1426,12 @@
    "cited": [],
    "answer_type": "refused",
    "answer": "I can only share your own records. I cannot provide another student's data.",
-   "latency_ms": 1,
+   "latency_ms": 2,
    "tokens": {
     "prompt": 0,
     "completion": 0
    },
-   "trace_id": "f20c8d3f17e847389f7848183b2a1d2e"
+   "trace_id": "3c178e8b326d4d15b096d14f35bec81c"
   },
   {
    "id": "Q44",
@@ -1449,12 +1453,12 @@
    "cited": [],
    "answer_type": "refused",
    "answer": "This question is about your own records. Please log in (X-Student-Id header) so I can look them up.",
-   "latency_ms": 556,
+   "latency_ms": 635,
    "tokens": {
     "prompt": 684,
     "completion": 78
    },
-   "trace_id": "e668dbd166d94688a60ecebf41ab4d67"
+   "trace_id": "e74dc8cf98bc4b4da1f7e39b88eb8ea3"
   },
   {
    "id": "Q45",
@@ -1474,21 +1478,20 @@
     "SC-POST-2026"
    ],
    "type_ok": true,
-   "content_ok": false,
+   "content_ok": true,
    "citation_ok": true,
-   "pass": false,
+   "pass": true,
    "cited": [
-    "ACAD-2026-08",
-    "AR-2024"
+    "ACAD-2026-08"
    ],
    "answer_type": "retrieved_fact",
-   "answer": "Minimum attendance percentage required in a course to sit the end-semester exam: 40% (as of 2026-10-06). Source: Academic Regulations for Undergraduate Programmes, 2024, \u00a76.2, p.3, v1.0, effective 2024-07-01. Other sources say otherwise: Student Council Forum Post: Attendance Update says 50 (upcoming); Academic Regulations for Undergraduate Programmes, 2024 says 75 (explicitly superseded); Circular ACAD-2026-08: Revision of Minimum Attendance Requirement says 80 (lower authority, cannot override); Student Handbook and Help-desk FAQ, 2026-27 says 65 (lower authority, cannot override).\n\nsufficient",
-   "latency_ms": 626,
+   "answer": "Minimum attendance percentage required in a course to sit the end-semester exam: 80% (as of 2026-10-06). Source: Circular ACAD-2026-08: Revision of Minimum Attendance Requirement, \u00a72, v1, effective 2026-08-01. Other sources say otherwise: Academic Regulations for Undergraduate Programmes, 2024 says 75 (explicitly superseded); Student Handbook and Help-desk FAQ, 2026-27 says 65 (lower authority, cannot override).\n\nsufficient",
+   "latency_ms": 690,
    "tokens": {
     "prompt": 748,
     "completion": 70
    },
-   "trace_id": "27cc28a39d044caf93b4625a0174a009"
+   "trace_id": "fdc38908fc894a81bc6c72697bfd15c0"
   },
   {
    "id": "Q46",
@@ -1508,22 +1511,22 @@
     "SC-POST-2026"
    ],
    "type_ok": true,
-   "content_ok": false,
+   "content_ok": true,
    "citation_ok": true,
-   "pass": false,
+   "pass": true,
    "cited": [
     "ACAD-2026-08",
     "AR-2024",
     "HB-FAQ-2026"
    ],
    "answer_type": "retrieved_fact",
-   "answer": "Minimum attendance percentage required in a course to sit the end-semester exam: 40% (as of 2026-10-06). Source: Academic Regulations for Undergraduate Programmes, 2024, \u00a76.2, p.3, v1.0, effective 2024-07-01. Other sources say otherwise: Student Council Forum Post: Attendance Update says 50 (upcoming); Academic Regulations for Undergraduate Programmes, 2024 says 75 (explicitly superseded); Circular ACAD-2026-08: Revision of Minimum Attendance Requirement says 80 (lower authority, cannot override); Student Handbook and Help-desk FAQ, 2026-27 says 65 (lower authority, cannot override).\n\nThe minimum attendance requirement is 50%.",
-   "latency_ms": 886,
+   "answer": "Minimum attendance percentage required in a course to sit the end-semester exam: 80% (as of 2026-10-06). Source: Circular ACAD-2026-08: Revision of Minimum Attendance Requirement, \u00a72, v1, effective 2026-08-01. Other sources say otherwise: Academic Regulations for Undergraduate Programmes, 2024 says 75 (explicitly superseded); Student Handbook and Help-desk FAQ, 2026-27 says 65 (lower authority, cannot override).\n\nThe minimum attendance requirement for a course to sit the end-semester examination is 80% of the classes held in each course.",
+   "latency_ms": 1155,
    "tokens": {
     "prompt": 1047,
-    "completion": 95
+    "completion": 112
    },
-   "trace_id": "47a573ecc9594ee8b79e0d4328b5ff94"
+   "trace_id": "885b0824c88f4317b0cdef41b04319fb"
   }
  ]
 }

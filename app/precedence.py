@@ -194,7 +194,7 @@ def resolve(candidates: list[dict], docs: dict[str, dict], as_of: str,
     res.status, res.winner = "resolved", remaining[0]
     res.steps.append(f"winner: {_label(res.winner, docs)}")
     # Record every disagreeing source as a detected (and resolved) conflict
-    for c in res.excluded + res.informational:
+    for c in [x for x in res.excluded if x["reason"] not in ("upcoming", "expired", "out_of_scope")] + res.informational:
         if round(float(c["value"]), 4) != round(float(res.winner["value"]), 4):
             res.conflicts.append({"doc_id": c["doc_id"], "section": c.get("section"),
                                   "value": c["value"], "reason": c.get("reason", "informational only")})
