@@ -1,4 +1,4 @@
-# Ollama runs on the host (ollama serve; ollama pull qwen2.5:7b).
+# Ollama runs on the host (ollama serve; ollama pull qwen2.5:0.5b).
 # The API reaches it via host.docker.internal (works on macOS/Windows; on Linux the
 # extra_hosts entry maps it to the host gateway).
 services:
@@ -7,7 +7,7 @@ services:
     ports: ["8000:8000"]
     environment:
       OLLAMA_URL: ${OLLAMA_URL:-http://host.docker.internal:11434}
-      OLLAMA_MODEL: ${OLLAMA_MODEL:-qwen2.5:7b}
+      OLLAMA_MODEL: ${OLLAMA_MODEL:-qwen2.5:0.5b}
       MOCK_LLM: ${MOCK_LLM:-false}
       DATA_DIR: /data
     volumes:

@@ -99,3 +99,13 @@ def test_naive_mode_picks_latest():
     docs = {"AR": doc("AR", 1, "2024-07-01"), "FAQ": doc("FAQ", 4, "2026-09-15")}
     r = resolve([rule("AR", 75), rule("FAQ", 65)], docs, "2026-10-06", mode="naive")
     assert r.winner["doc_id"] == "FAQ"
+
+
+def test_rule_evidence_rejects_mislabelled_llm_rules():
+    from app.rules import _plausible
+    assert _plausible("min_attendance_pct", 80, "a minimum attendance of 80% of the classes held")
+    assert not _plausible("min_attendance_pct", 40, "a minimum of 40 marks out of 100 in total")
+    assert not _plausible("revaluation_fee_per_course", 10, "revaluation must be made within 10 days")
+    assert _plausible("revaluation_fee_per_course", 750, "The revaluation fee is Rs 750 per course.")
+    assert _plausible("supplementary_fee_per_course", 1000, "The supplementary examination fee is Rs 1,000 per course.")
+    assert _plausible("placement_min_cgpa", 6.5, "minimum CGPA of 6.5 at the time of registration for placement drives")

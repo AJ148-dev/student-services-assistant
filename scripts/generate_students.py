@@ -188,7 +188,7 @@ def inject_edge_cases(data, pass_mark, min_att, old_min_att, cgpa_cut):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--out", default=str(config.SEED_STUDENTS_DIR))
-    ap.add_argument("--model", default=config.OLLAMA_MODEL)
+    ap.add_argument("--model", default="qwen2.5:7b")  # the committed data was generated with the 7B model
     # Thresholds come from the rule registry documents; defaults match the seed corpus.
     ap.add_argument("--pass-mark", type=float, default=40)        # AR-2024 §6.2
     ap.add_argument("--min-attendance", type=float, default=80)   # ACAD-2026-08 §2 (supersedes AR-2024 §7.1)

@@ -53,7 +53,7 @@ def active_model() -> str:
 def _ollama_chat(messages: list[dict]) -> str:
     r = httpx.post(f"{config.OLLAMA_URL}/api/chat", timeout=config.LLM_TIMEOUT, json={
         "model": config.OLLAMA_MODEL, "messages": messages, "format": "json",
-        "stream": False, "options": {"temperature": 0, "num_ctx": 8192},
+        "stream": False, "keep_alive": config.OLLAMA_KEEP_ALIVE, "options": {"temperature": 0, "num_ctx": config.OLLAMA_NUM_CTX},
     })
     r.raise_for_status()
     data = r.json()

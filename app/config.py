@@ -28,7 +28,9 @@ SEED_STUDENTS_DIR = ROOT / "data" / "students"
 # LLM
 MOCK_LLM = _bool("MOCK_LLM")
 OLLAMA_URL = os.getenv("OLLAMA_URL", "http://localhost:11434")
-OLLAMA_MODEL = os.getenv("OLLAMA_MODEL", "qwen2.5:7b")
+OLLAMA_MODEL = os.getenv("OLLAMA_MODEL", "qwen2.5:0.5b")  # small on purpose: the LLM only routes and phrases
+OLLAMA_NUM_CTX = int(os.getenv("OLLAMA_NUM_CTX", "4096"))
+OLLAMA_KEEP_ALIVE = os.getenv("OLLAMA_KEEP_ALIVE", "2m")  # unload soon after use
 LLM_TIMEOUT = float(os.getenv("LLM_TIMEOUT", "120"))
 # Optional cloud fallback (OpenAI-compatible). Off unless CLOUD_FALLBACK=true. Disclosed in README.
 CLOUD_FALLBACK = _bool("CLOUD_FALLBACK")
@@ -43,6 +45,8 @@ MOCK_EMBED = _bool("MOCK_EMBED")  # hashing embedder for fast tests, no model do
 # Retrieval
 TOP_K = int(os.getenv("TOP_K", "8"))
 MIN_RELEVANCE = float(os.getenv("MIN_RELEVANCE", "0.35"))  # cosine similarity floor
+# Share of the question's content words that must appear in a chunk for it to count as evidence
+MIN_COVERAGE = float(os.getenv("MIN_COVERAGE", "0.5"))
 
 # "policy" = Annex A resolver; "naive" = no precedence (baseline used only in evaluation)
 PRECEDENCE_MODE = os.getenv("PRECEDENCE_MODE", "policy")

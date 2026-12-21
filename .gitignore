@@ -5,3 +5,4 @@ __pycache__/
 var/
 .env
 .DS_Store
+.venv.noindex/

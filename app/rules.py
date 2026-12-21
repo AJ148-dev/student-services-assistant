@@ -129,6 +129,29 @@ def _value_in_quote(value: float, quote: str) -> bool:
     return any(abs(n - value) < 1e-9 for n in nums)
 
 
+# Typed evidence each rule must show in its quote. {v} is the value as it may be written in the text.
+EVIDENCE = {
+    "min_attendance_pct": [r"attendance", r"{v}\s*%"],
+    "attendance_condonation_margin_pct": [r"condon", r"{v}\s*(%|percent|percentage points)"],
+    "pass_mark_total": [r"\bpass", r"{v}\s*marks"],
+    "placement_min_cgpa": [r"cgpa", r"placement|drive", r"{v}"],
+    "placement_max_active_backlogs": [r"backlog", r"placement|drive|registration"],
+    "supplementary_fee_per_course": [r"supplementary", r"fee", r"(rs\.?|₹|inr)\s*{v}"],
+    "revaluation_fee_per_course": [r"revaluation", r"fee", r"(rs\.?|₹|inr)\s*{v}"],
+}
+
+
+def _plausible(key: str, value: float, quote: str) -> bool:
+    """Reject an LLM-extracted rule whose quote does not carry the right kind of evidence
+    (e.g. '40 marks to pass' labelled as minimum attendance, or '10 days' labelled as a fee)."""
+    low = quote.lower()
+    v = f"{value:g}"
+    num = rf"(?<![\d.]){re.escape(v)}(?:\.0+)?" if "." not in v else rf"(?<![\d.]){re.escape(v)}0*"
+    if value >= 1000:  # allow 1,000 style
+        num = rf"(?:{num}|{re.escape(f'{value:,.0f}')})"
+    return all(re.search(p.replace("{v}", num), low) for p in EVIDENCE.get(key, []))
+
+
 def llm_extract(text: str) -> list[dict]:
     if not any(kw in text.lower() for spec in CATALOG.values() for kw in spec["keywords"]):
         return []
@@ -140,7 +163,8 @@ def llm_extract(text: str) -> list[dict]:
         return []
     valid = []
     for r in out.rules:  # validation: catalogue key, verbatim quote, value in quote
-        if r.rule_key in CATALOG and _norm_ws(r.quote) in _norm_ws(text) and _value_in_quote(r.value, r.quote):
+        if r.rule_key in CATALOG and _norm_ws(r.quote) in _norm_ws(text) and _value_in_quote(r.value, r.quote) \
+                and _plausible(r.rule_key, r.value, r.quote):
             valid.append({"rule_key": r.rule_key, "value": r.value, "quote": r.quote.strip(), "extracted_by": "llm"})
     return valid
 

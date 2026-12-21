@@ -55,7 +55,7 @@ Streamlit UI ──► FastAPI (/ask, /ingest, /audit, /documents, /health)
 
 ### Local (recommended for the demo)
 ```bash
-ollama pull qwen2.5:7b && ollama serve            # LLM on the host
+ollama pull qwen2.5:0.5b && ollama serve          # LLM on the host
 uv venv -p 3.12 .venv && uv pip install -r requirements.txt   # or: python -m venv .venv && pip install -r requirements.txt
 .venv/bin/uvicorn app.main:app --port 8000        # first start ingests data/docs + loads data/students
 .venv/bin/streamlit run ui/streamlit_app.py       # UI on :8501
@@ -71,7 +71,7 @@ ChromaDB live in the `appdata` volume, so restarts do **not** re-ingest.
 ### Configuration (env vars)
 | var | default | meaning |
 |---|---|---|
-| `OLLAMA_MODEL` | `qwen2.5:7b` | local model |
+| `OLLAMA_MODEL` | `qwen2.5:0.5b` | local model (deliberately small: it only routes and phrases; see "Model choice") |
 | `MOCK_LLM` | `false` | run with no LLM. Routing falls back to keyword rules and answers are extractive. |
 | `MOCK_EMBED` | `false` | hashing embedder (tests only) |
 | `EMBED_MODEL` | `BAAI/bge-small-en-v1.5` | sentence-transformers model |

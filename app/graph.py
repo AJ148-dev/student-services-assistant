@@ -28,6 +28,11 @@ required requirement requirements rule rules university student students get tel
 maximum per is there""".split())
 
 PERSONAL = re.compile(r"\b(my|mine|am i|can i|do i|will i|have i|i am|i'm|i failed|i pass|i have|me)\b", re.I)
+# Explicitly about the asker's own records: without a login these are refused, everything else is answered as policy
+STRONG_PERSONAL = re.compile(
+    r"\bmy\s+(own\s+)?(attendance|marks?|results?|cgpa|grades?|backlogs?|records?|scores?|profile|eligibility)|"
+    r"\bam i\b|\b(have|did) i (pass|fail)|\bi (failed|passed|have \d|got)\b|\bif i (pass|clear)", re.I)
+PROCEDURE = re.compile(r"\bhow (do|can|should|to)\b|\bwhat (is|are) the (steps|procedure|process)|\bprocedure\b", re.I)
 OTHER_STUDENT = re.compile(
     r"\b(?!my\b|your\b)([a-z]+)'s\s+(attendance|marks?|results?|cgpa|grades?|backlogs?|record|data)|"
     r"\b(another|other|my friend'?s?|classmate'?s?|roommate'?s?)\s+(student'?s?\s+)?"
@@ -85,7 +90,7 @@ Return: {{"intent": "...", "tools": ["tool_name", ...], "course": "<course name 
 
 def _heuristic_route(q: str, has_student: bool) -> RouteOut:
     low = q.lower()
-    personal = bool(PERSONAL.search(q))
+    personal = bool(PERSONAL.search(q)) and not PROCEDURE.search(q)
     t: list[str] = []
     what_if = bool(re.search(r"\bif i\b|what if|suppose|assuming|will i be", low))
     if personal:
@@ -135,8 +140,8 @@ def route(s: State) -> State:
             out.tools = []
         # Deterministic safety net: union with the keyword plan so an LLM miss cannot drop a needed tool.
         out.tools = list(dict.fromkeys(out.tools + heur.tools))
-        if not sid and not heur.tools:
-            out.tools = []  # without login, only refuse when the question is clearly about "my" records
+        if PROCEDURE.search(q):
+            out.tools = []
         router = out
     except llm.LLMError:
         router = heur
@@ -156,8 +161,10 @@ def route(s: State) -> State:
             args["assume_pass"] = codes or _failed_courses(sid)
         planned.append({"tool": name, "args": args})
     if planned and not sid:
-        return {"refusal": "This question is about your own records. Please log in (X-Student-Id header) "
-                           "so I can look them up.", "intent": router.intent}
+        if STRONG_PERSONAL.search(q):
+            return {"refusal": "This question is about your own records. Please log in (X-Student-Id header) "
+                               "so I can look them up.", "intent": router.intent}
+        planned = []  # e.g. "Can I register for placement with a backlog?" -> answer the general rule
     keys = rules.keys_for_question(q)
     return {"intent": router.intent, "tools_planned": planned, "course": course, "rule_keys": keys}
 
@@ -170,7 +177,14 @@ def _failed_courses(sid: Optional[str]) -> list[str]:
 
 # ------------------------------------------------------------------ retrieve
 def _content_words(text: str) -> set[str]:
-    return {w[:6] for w in re.findall(r"[a-z]+", text.lower()) if w not in STOP and len(w) > 2}
+    return {w for w in re.findall(r"[a-z]+", text.lower()) if w not in STOP and len(w) > 2}
+
+
+def _matches(qw: str, words: set[str]) -> bool:
+    """Crude stemming: 'exam' matches 'examination', 'attend' matches 'attendance'."""
+    if qw in words:
+        return True
+    return len(qw) >= 4 and any(len(w) >= 4 and (w.startswith(qw) or qw.startswith(w)) for w in words)
 
 
 def retrieve(s: State) -> State:
@@ -184,8 +198,10 @@ def retrieve(s: State) -> State:
         if config.PRECEDENCE_MODE == "naive" and status not in ("unknown",):
             status, reason = "applicable", "naive mode"
         d = docs.get(c["doc_id"], {})
-        overlap = len(qwords & _content_words(c["text"] + " " + c.get("heading", "") + " " + d.get("title", "")))
-        out.append({**c, "status": status, "status_reason": reason, "lexical_overlap": overlap,
+        cwords = _content_words(c["text"] + " " + c.get("heading", "") + " " + d.get("title", ""))
+        overlap = sum(_matches(w, cwords) for w in qwords)
+        coverage = round(overlap / len(qwords), 2) if qwords else 0.0
+        out.append({**c, "status": status, "status_reason": reason, "lexical_overlap": overlap, "coverage": coverage,
                     "authority_level": d.get("authority_level"), "title": d.get("title"),
                     "version": d.get("version"), "effective_from": d.get("effective_from")})
     return {"chunks": out}
@@ -253,8 +269,9 @@ Reply with JSON: {"answer": "...", "citations": ["S1"], "sufficient": true, "mis
 
 
 def _usable_chunks(s: State) -> list[dict]:
+    # Deterministic evidence gate (abstention): semantic similarity AND enough of the question's terms present
     good = [c for c in s.get("chunks", []) if c["status"] == "applicable"
-            and (c["score"] >= config.MIN_RELEVANCE or c["lexical_overlap"] >= 2) and c["lexical_overlap"] >= 1]
+            and c["score"] >= config.MIN_RELEVANCE and c["coverage"] >= config.MIN_COVERAGE]
     return good[:5]
 
 
