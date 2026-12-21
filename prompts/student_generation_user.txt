@@ -1,0 +1,19 @@
+Generate {n} synthetic students for the programme "{programme}", admitted in batch_year {batch_year}, currently in semester {current_semester}.
+Each student takes exactly these courses: {courses}.
+
+Make the group realistic and varied:
+- most students attend 80-98% of classes, a few attend 70-80%;
+- most students pass comfortably (total 50-90), one or two are borderline (total 40-48);
+- at most one student fails a course (total below 40);
+- CGPA spread between 5.5 and 9.6.
+Use a diverse mix of fictional Indian first and last names, all different from each other{avoid}.
+
+Return JSON with this exact shape:
+{{"students": [
+  {{"full_name": "string",
+    "cgpa": 7.42,
+    "records": [
+      {{"course_code": "CODE", "classes_held": 48, "classes_attended": 44,
+        "internal_marks": 31, "external_marks": 38, "absent": false}}
+    ]}}
+]}}
