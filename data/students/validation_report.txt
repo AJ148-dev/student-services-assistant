@@ -1,0 +1,15 @@
+Validation of data/students
+pass mark = 40 [command line]; min attendance = 80% [command line]; placement CGPA = 6.5 [command line]
+rows: students=32, courses=6, attendance=96, results=96
+
+VIOLATIONS: 0
+WARNINGS: 0
+
+EDGE-CASE COVERAGE:
+  [x] attendance exactly 80%: S1009/CS201, S1022/EC202, S1029/EC202
+  [x] attendance one class below threshold: S1010/CS201, S1022/EC201
+  [x] failed with total = pass mark - 1 (39): S1001/CS201, S1017/EC201
+  [x] absent result: S1002/MA201, S1003/MA201, S1012/CS201, S1028/EC201
+  [x] detained: S1012/CS202, S1025/EC202
+  [x] multiple backlogs (>=2): S1003, S1012
+  [x] CGPA exactly at placement cut-off 6.5: S1004

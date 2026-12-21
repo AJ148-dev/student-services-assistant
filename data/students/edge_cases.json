@@ -1,0 +1,130 @@
+[
+  {
+    "student_id": "S1009",
+    "course_code": "CS201",
+    "case": "attendance exactly at threshold 80%",
+    "attendance_pct": 80.0
+  },
+  {
+    "student_id": "S1010",
+    "course_code": "CS201",
+    "case": "attendance one class below threshold",
+    "attendance_pct": 78.0
+  },
+  {
+    "student_id": "S1011",
+    "course_code": "CS202",
+    "case": "attendance exactly 75% (the pre-August-2026 threshold; test with as_of_date)",
+    "attendance_pct": 75.0
+  },
+  {
+    "student_id": "S1001",
+    "course_code": "CS201",
+    "case": "failed with total = pass mark - 1 (39)",
+    "total": 39,
+    "result": "FAIL"
+  },
+  {
+    "student_id": "S1002",
+    "course_code": "MA201",
+    "case": "absent in end-semester exam",
+    "total": 28,
+    "result": "ABSENT"
+  },
+  {
+    "student_id": "S1012",
+    "course_code": "CS202",
+    "case": "detained: attendance far below threshold",
+    "attendance_pct": 45.83
+  },
+  {
+    "student_id": "S1012",
+    "course_code": "CS202",
+    "case": "detained in course",
+    "total": 15,
+    "result": "DETAINED"
+  },
+  {
+    "student_id": "S1003",
+    "course_code": "CS201",
+    "case": "multiple backlogs (1/3)",
+    "total": 35,
+    "result": "FAIL"
+  },
+  {
+    "student_id": "S1003",
+    "course_code": "CS202",
+    "case": "multiple backlogs (2/3)",
+    "total": 30,
+    "result": "FAIL"
+  },
+  {
+    "student_id": "S1003",
+    "course_code": "MA201",
+    "case": "multiple backlogs (3/3)",
+    "total": 22,
+    "result": "ABSENT"
+  },
+  {
+    "student_id": "S1004",
+    "case": "CGPA exactly at placement cut-off",
+    "cgpa": 6.5
+  },
+  {
+    "student_id": "S1005",
+    "case": "CGPA 0.01 below placement cut-off",
+    "cgpa": 6.49
+  },
+  {
+    "student_id": "S1017",
+    "course_code": "EC201",
+    "case": "ECE: failed with total = pass mark - 1",
+    "total": 39,
+    "result": "FAIL"
+  },
+  {
+    "student_id": "S1025",
+    "course_code": "EC202",
+    "case": "zero classes attended (attended = 0 boundary)",
+    "attendance_pct": 0.0
+  },
+  {
+    "student_id": "S1025",
+    "course_code": "EC202",
+    "case": "detained (zero attendance)",
+    "total": 0,
+    "result": "DETAINED"
+  },
+  {
+    "student_id": "S1026",
+    "course_code": "EC201",
+    "case": "100% attendance (attended = held boundary)",
+    "attendance_pct": 100.0
+  },
+  {
+    "student_id": "S1026",
+    "course_code": "EC202",
+    "case": "100% attendance (attended = held boundary)",
+    "attendance_pct": 100.0
+  },
+  {
+    "student_id": "S1026",
+    "course_code": "MA211",
+    "case": "100% attendance (attended = held boundary)",
+    "attendance_pct": 100.0
+  },
+  {
+    "student_id": "S1027",
+    "course_code": "MA211",
+    "case": "total exactly at pass mark (40) -> PASS",
+    "total": 40,
+    "result": "PASS"
+  },
+  {
+    "student_id": "S1018",
+    "course_code": "EC201",
+    "case": "maximum marks 40 + 60 = 100",
+    "total": 100,
+    "result": "PASS"
+  }
+]
