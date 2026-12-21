@@ -139,7 +139,7 @@ def resolve(candidates: list[dict], docs: dict[str, dict], as_of: str,
         a = applicability(docs[c["doc_id"]], as_of, scope)
         if a == "applicable":
             live.append(c)
-        elif a == "upcoming":
+        elif a == "upcoming" and docs[c["doc_id"]]["authority_level"] < 5:
             res.upcoming.append(c)
             res.steps.append(f"1. excluded (not yet effective, upcoming): {_label(c, docs)}")
         else:

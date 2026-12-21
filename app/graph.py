@@ -127,8 +127,16 @@ def route(s: State) -> State:
         if out.asks_about_other_student and not PERSONAL.search(q):
             return {"refusal": "I can only share your own records. I cannot provide another student's data.",
                     "intent": "other"}
+        # The LLM's tool picks are only trusted for questions about the asker's own situation; a procedure or
+        # policy question ("How do I apply for ...") never triggers personal-data tools.
+        if heur.intent in ("procedure", "policy") and out.intent not in ("personal", "eligibility", "what_if"):
+            out.tools = []
+        if heur.intent == "procedure" and not heur.tools:
+            out.tools = []
         # Deterministic safety net: union with the keyword plan so an LLM miss cannot drop a needed tool.
         out.tools = list(dict.fromkeys(out.tools + heur.tools))
+        if not sid and not heur.tools:
+            out.tools = []  # without login, only refuse when the question is clearly about "my" records
         router = out
     except llm.LLMError:
         router = heur
@@ -389,7 +397,8 @@ def finalize(s: State) -> State:
     # Upcoming documents retrieved for this question (doc-level), and unofficial content seen
     seen = {u["doc_id"] for u in upcoming}
     for c in s.get("chunks", []):
-        if c["status"] == "upcoming" and c["doc_id"] not in seen and c["lexical_overlap"] >= 2:
+        if c["status"] == "upcoming" and c["doc_id"] not in seen and c["lexical_overlap"] >= 2 \
+                and (c["authority_level"] or 5) < 5:
             seen.add(c["doc_id"])
             upcoming.append({"doc_id": c["doc_id"], "title": c["title"], "effective_from": c["effective_from"],
                              "excerpt": re.sub(r"\s+", " ", c["text"])[:200]})

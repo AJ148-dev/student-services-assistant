@@ -164,6 +164,7 @@ def ingest_file(path: Path, meta: DocMetadata, use_llm_rules: Optional[bool] = N
         for r in rules.extract_rules(c["text"], use_llm):
             extracted.append({**r, "section": c.get("section"), "page": c.get("page")})
 
+    n = vectorstore.upsert_chunks(meta.doc_id, chunks)  # vectors first: a doc is registered only once searchable
     with db.session() as conn:
         conn.execute("""INSERT OR REPLACE INTO documents (doc_id, title, doc_type, issuing_authority,
             authority_level, version, effective_from, effective_to, programme_scope, batch_scope, supersedes,
@@ -174,7 +175,6 @@ def ingest_file(path: Path, meta: DocMetadata, use_llm_rules: Optional[bool] = N
             json.dumps(meta.supersedes), meta.source_url, meta.synthetic, str(path), len(chunks),
             datetime.now(timezone.utc).isoformat(timespec="seconds")))
         rules.save_rules(conn, meta.doc_id, extracted)
-    n = vectorstore.upsert_chunks(meta.doc_id, chunks)
     return {"doc_id": meta.doc_id, "chunks_indexed": n, "rules_extracted": len(extracted),
             "status": "indexed" if n else "empty"}
 

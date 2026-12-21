@@ -3,6 +3,10 @@ switch modes without code changes."""
 import os
 
 os.environ.setdefault("ANONYMIZED_TELEMETRY", "False")
+import logging  # noqa: E402
+
+for _name in ("chromadb.telemetry", "chromadb.telemetry.product.posthog", "chromadb.segment.impl.vector.local_persistent_hnsw"):
+    logging.getLogger(_name).setLevel(logging.CRITICAL)
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
