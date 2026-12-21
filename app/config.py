@@ -1,6 +1,8 @@
 """Runtime configuration. Everything is an environment variable so judges can
 switch modes without code changes."""
 import os
+
+os.environ.setdefault("ANONYMIZED_TELEMETRY", "False")
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
